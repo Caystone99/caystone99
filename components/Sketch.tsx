@@ -27,6 +27,49 @@ export default function Sketch({ kind }: { kind: Entry["sketch"] }) {
   return (
     <svg viewBox="0 0 200 150" className={`sketch sketch-${kind}`} aria-hidden="true">
       <g filter="url(#pen)" {...common}>
+        {kind === "gallery" && (
+          <>
+            <path d="M22 124 h156" />
+            <path d="M22 130 h156" className="faint" />
+            {/* Three works on the wall, each lit in turn, with someone walking along them. */}
+            {[[34, 50, 34, 44], [84, 42, 40, 52], [140, 54, 28, 36]].map(([x, y, w, h], i) => (
+              <g key={i}>
+                <path d={`M${x + w / 2 - 5} 16 h10`} />
+                <path d={`M${x + w / 2 - 3} 18 L${x + 2} ${y - 3} M${x + w / 2 + 3} 18 L${x + w - 2} ${y - 3}`} strokeDasharray="2 4" className="m-window" style={wait(i * 1.6)} />
+                <rect x={x} y={y} width={w} height={h} rx="1.5" />
+                <rect x={x + 4} y={y + 4} width={w - 8} height={h - 8} rx="1" className="faint" />
+              </g>
+            ))}
+            <path d="M40 84 l7 -10 l6 6 l5 -5 l6 9" className="faint" />
+            <circle cx="104" cy="62" r="7" className="faint" />
+            <path d="M92 84 q12 -12 24 0" className="faint" />
+            <path d="M146 66 h16 M146 74 h12 M146 82 h14" className="faint" />
+            <g className="m-walk">
+              <circle cx="26" cy="96" r="4" />
+              <path d="M26 100 v12" />
+              <path d="M26 104 l-5 5 M26 104 l5 4" />
+              <path d="M26 112 l-4 11" className="m-leg-l" style={at(26, 112)} />
+              <path d="M26 112 l4 11" className="m-leg-r" style={at(26, 112)} />
+            </g>
+          </>
+        )}
+        {kind === "notch" && (
+          <>
+            <rect x="38" y="22" width="124" height="84" rx="7" />
+            {/* The notch opens into a panel playing music, then tucks back in. */}
+            <g className="m-notch" style={at(100, 22)}>
+              <path d="M66 22 v10 q0 10 10 10 h48 q10 0 10 -10 v-10" fill="currentColor" fillOpacity="0.12" />
+              <rect x="74" y="27" width="10" height="10" rx="2" className="faint" />
+              {[0, 1, 2, 3].map((n) => (
+                <path key={n} d={`M${108 + n * 5} 37 v-8`} className="m-eq" style={at(108 + n * 5, 37, n * 0.18)} />
+              ))}
+            </g>
+            <path d="M52 62 h44 M52 72 h60 M52 82 h36" className="faint" />
+            <rect x="122" y="58" width="26" height="30" rx="2" className="faint" />
+            <path d="M24 112 h152 l-10 10 h-132 z" />
+            <path d="M88 112 h24" className="faint" />
+          </>
+        )}
         {kind === "arm" && (
           <>
             <path d="M40 132 h70" />

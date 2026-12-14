@@ -31,7 +31,7 @@ export type Entry = {
   status: "Building" | "In progress" | "Exploring" | "Reading";
   body: string;
   margin: string;
-  sketch: "company" | "arm" | "hexapod" | "wheels" | "autonomy" | "regen" | "swarm" | "loop" | "book";
+  sketch: "company" | "gallery" | "notch" | "arm" | "hexapod" | "wheels" | "autonomy" | "regen" | "swarm" | "loop" | "book";
   link?: { href: string; label: string };
 };
 
@@ -43,42 +43,54 @@ export const bench: Entry[] = [
     link: { href: "https://khronahq.com", label: "khronahq.com" },
   },
   {
-    key: "arm", no: "02", title: "Arm", field: "robotics", status: "In progress", sketch: "arm",
+    key: "murales", no: "02", title: "Murales", field: "software", status: "Building", sketch: "gallery",
+    body: "A room for every artist at yourname.murales.space: their work hung on walls people can walk along, and sold from where it hangs.",
+    margin: "a gallery you walk into",
+    link: { href: "https://murales.space", label: "murales.space" },
+  },
+  {
+    key: "notchkit", no: "03", title: "NotchKit", field: "software", status: "Building", sketch: "notch",
+    body: "A Mac app that turns the notch into a home for music, the calendar, timers, a shelf, the clipboard and a private AI assistant that can see, search and talk.",
+    margin: "living under my notch as I write",
+    link: { href: "https://notch.caleblivingstone.xyz", label: "notch.caleblivingstone.xyz" },
+  },
+  {
+    key: "arm", no: "04", title: "Arm", field: "robotics", status: "In progress", sketch: "arm",
     body: "A robot arm, end to end: the kinematics, the control, and getting the gripper to land where the maths says it should.",
     margin: "notes + footage when it moves",
   },
   {
-    key: "hexapod", no: "03", title: "Hexapod", field: "robotics", status: "In progress", sketch: "hexapod",
+    key: "hexapod", no: "05", title: "Hexapod", field: "robotics", status: "In progress", sketch: "hexapod",
     body: "Six legs, one body. Gaits, balance and uneven ground: the interesting problems start when the floor isn't flat.",
     margin: "notes as it learns to walk",
   },
   {
-    key: "two-wheeler", no: "04", title: "Two-wheeler", field: "robotics", status: "In progress", sketch: "wheels",
+    key: "two-wheeler", no: "06", title: "Two-wheeler", field: "robotics", status: "In progress", sketch: "wheels",
     body: "A two-wheeled robot, from the motors and the control loop up.",
     margin: "on the bench now",
   },
   {
-    key: "autonomy", no: "05", title: "Autonomous systems", field: "robotics", status: "Exploring", sketch: "autonomy",
+    key: "autonomy", no: "07", title: "Autonomous systems", field: "robotics", status: "Exploring", sketch: "autonomy",
     body: "Machines that sense, decide and act on their own, and what that changes about how people and goods move, across very different sectors.",
     margin: "mobility first",
   },
   {
-    key: "regen", no: "06", title: "Regenerative braking", field: "robotics", status: "Exploring", sketch: "regen",
+    key: "regen", no: "08", title: "Regenerative braking", field: "robotics", status: "Exploring", sketch: "regen",
     body: "Recovering the energy a vehicle spends slowing down, instead of losing it as heat. Paired with autonomy, a way to make getting around cheaper and go further.",
     margin: "braking that charges",
   },
   {
-    key: "swarm", no: "07", title: "Swarm", field: "robotics", status: "In progress", sketch: "swarm",
+    key: "swarm", no: "09", title: "Swarm", field: "robotics", status: "In progress", sketch: "swarm",
     body: "Many simple robots, one behaviour. No leader: each follows a few local rules, and the group does the rest.",
     margin: "the dots at the top of this page run the same idea",
   },
   {
-    key: "rl", no: "08", title: "Reinforcement learning", field: "software", status: "Reading", sketch: "loop",
+    key: "rl", no: "10", title: "Reinforcement learning", field: "software", status: "Reading", sketch: "loop",
     body: "Agents that learn by trying and being rewarded, not by being told. Reading everything I can on it, and the thread I keep pulling across the arm, the hexapod, the two-wheeler and the swarm.",
     margin: "obsessed, honestly",
   },
   {
-    key: "materials", no: "09", title: "Material Science", field: "materials", status: "Reading", sketch: "book",
+    key: "materials", no: "11", title: "Material Science", field: "materials", status: "Reading", sketch: "book",
     body: "How what something is made of decides what it can do. Reading for now; notes will land here as reading turns into experiments.",
     margin: "reading list soon",
   },

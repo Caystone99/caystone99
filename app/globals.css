@@ -177,6 +177,9 @@ a { color: inherit; }
 .m-window { opacity: 0.15; animation: m-window 5.4s ease-in-out infinite; }
 .m-draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: m-draw 3.2s ease-in-out infinite; }
 .m-page { animation: m-page 6s ease-in-out infinite; }
+.m-walk { animation: m-walk 10s linear infinite; }
+.m-notch { animation: m-notch 5s ease-in-out infinite; }
+.m-eq { animation: m-eq 0.9s ease-in-out infinite; }
 
 @keyframes m-flow { to { stroke-dashoffset: -16; } }
 @keyframes m-road { to { stroke-dashoffset: 34; } }
@@ -194,6 +197,9 @@ a { color: inherit; }
 @keyframes m-node { 0%, 70%, 100% { transform: scale(1); } 20% { transform: scale(1.8); } }
 @keyframes m-window { 0%, 15% { opacity: 0.15; } 30%, 80% { opacity: 1; } 95%, 100% { opacity: 0.15; } }
 @keyframes m-draw { 0% { stroke-dashoffset: 1; opacity: 1; } 55%, 85% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes m-walk { 0% { transform: translateX(0); opacity: 0; } 6%, 90% { opacity: 1; } 100% { transform: translateX(150px); opacity: 0; } }
+@keyframes m-notch { 0%, 12%, 100% { transform: scale(0.38, 0.6); } 28%, 82% { transform: scale(1, 1); } }
+@keyframes m-eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
 @keyframes m-page { 0%, 20% { transform: scaleX(1); opacity: 0; } 25% { opacity: 0.9; } 55% { transform: scaleX(-1); opacity: 0.9; } 62%, 100% { transform: scaleX(-1); opacity: 0; } }
 .card-body { display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; flex: 1; }
 .card-meta { display: flex; align-items: center; gap: 12px; font-family: var(--font-mono), monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
