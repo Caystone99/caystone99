@@ -84,12 +84,12 @@ export const bench: Entry[] = [
   },
 ];
 
-// Where I work, and what I've built for each.
+// Where I work, and what I've built for each. A project with no `for` is my own.
 export type Org = "inairis" | "excelsior" | "partyra";
 
 export const work: {
   roles: { key: Org; name: string; role: string; what: string; href: string }[];
-  built: { name: string; for: Org; what: string; href: string }[];
+  built: { name: string; for?: Org; what: string; href: string }[];
 } = {
   roles: [
     { key: "inairis", name: "Inairis", role: "Technical Product Manager", what: "A boutique software studio in Paris: strategy, design, web, mobile and AI.", href: "https://inairis.com" },
@@ -100,10 +100,13 @@ export const work: {
     { name: "Melrys", for: "inairis", what: "Set up your company in France and hand over your accounting: invoicing, billing and the paperwork.", href: "https://www.melrys.fr" },
     { name: "Passage", for: "inairis", what: "A VPN for China: one key, three devices, unlimited data.", href: "https://passageway.fr" },
     { name: "SourcingPick", for: "inairis", what: "Between the factory and the ship: sourcing, quality checks, consolidation and sea freight out of Guangzhou.", href: "https://sourcingpick.com" },
+    { name: "Club France International", for: "inairis", what: "A private network for friends of France: advice, introductions and events for entrepreneurs, leaders and investors, from Hong Kong to Paris.", href: "https://cficlubfrance.com" },
     { name: "Excelsior Africa", for: "excelsior", what: "Seed funding and technical support for West African entrepreneurs, from their first steps.", href: "https://excelsior-africa.com" },
     { name: "Excelsior Distribution", for: "excelsior", what: "Helps companies, investors and institutions design, structure and launch economic initiatives in African markets.", href: "https://excelsior-distribution.com" },
     { name: "Partyra", for: "partyra", what: "Discover events and buy tickets: the mobile app and the website.", href: "https://partyra.com" },
-    // The CFI project (Inairis) joins this list once it has its domain.
+    { name: "PASSR", for: "partyra", what: "The operating system for a venue: tickets, tables, guest lists, promoters and a CRM that builds itself, under the venue's own brand.", href: "https://passr.partyra.com" },
+    { name: "Murales", what: "Every artist gets a room at yourname.murales.space: walls to hang their work along, and sell it from where it hangs.", href: "https://murales.space" },
+    { name: "NotchKit", what: "Turns a Mac's notch into a home for music, the calendar, timers, a shelf, the clipboard and a private AI assistant.", href: "https://notch.caleblivingstone.xyz" },
   ],
 };
 

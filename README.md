@@ -25,7 +25,7 @@ Next.js 16, React 19 and TypeScript, styled with plain CSS. Notes live in [Turso
 Almost everything the site says is in `lib/content.ts`:
 
 - `bench`: projects and interests. Add an entry and it appears as a card with its drawing (`sketch`) and a link to its notes.
-- `work`: roles (`roles`) and things built (`built`, each tagged with who it was `for`).
+- `work`: roles (`roles`) and things built (`built`, each tagged with who it was `for`, or left untagged for my own projects).
 - `person`, `elsewhere` and `place`: name, motto, links, and the city the clock and weather follow.
 
 Each bench drawing lives in `components/Sketch.tsx`. Its motion is in `app/globals.css` under "Bench motion".
