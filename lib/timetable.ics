@@ -1,0 +1,1744 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//course-kit//timetable//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Course timetable
+BEGIN:VEVENT
+UID:course-kit-2026-12-14@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:RSND: Welcome\; What is a Robot\; Search and Sample Return
+DESCRIPTION:• RSND · Welcome: The World of Robotics → Let's Get Starte
+ d! (20 min)\n• RSND · What is a Robot: What is a Robot? → Essential E
+ lements of Robotics (18 min)\n• RSND · Search and Sample Return: Overvi
+ ew of the Project → Workspace Playground (2 h 30)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-15@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:RSND: Search and Sample Return
+DESCRIPTION:• RSND · Search and Sample Return: The Perception Step → O
+ nline: Rover Lab (3 h 10)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-16@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:RSND: Search and Sample Return
+DESCRIPTION:• RSND · Search and Sample Return: Environment Setup (Local)
+  → Common Questions (24 min)\n• RSND · Search and Sample Return: proj
+ ect work\, session 1 of 4 (2 h 36)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-17@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:RSND: Search and Sample Return
+DESCRIPTION:• RSND · Search and Sample Return: project work\, session 2 
+ of 4 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-18@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:RSND: Search and Sample Return
+DESCRIPTION:• RSND · Search and Sample Return: project work\, session 3 
+ of 4 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-21@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:RSND: Search and Sample Return\; Introduction to ROS\; Packages & C
+ atkin Workspaces\; Write ROS Nodes
+DESCRIPTION:• RSND · Search and Sample Return: project work\, session 4 
+ of 4 (24 min)\n• RSND · Introduction to ROS: Welcome to ROS Essentials 
+ → Recap (1 h 36)\n• RSND · Packages & Catkin Workspaces: Overview of 
+ Catkin Workspaces and Packages → Recap (36 min)\n• RSND · Write ROS N
+ odes: Overview → Simple Mover: The Code (28 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-22@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:RSND: Write ROS Nodes\; GitHub\; Introduction to C++ for Robotics
+DESCRIPTION:• RSND · Write ROS Nodes: ROS Services → Recap (1 h 08)\n
+ • RSND · GitHub: Introduction → Next Steps (37 min)\n• RSND · Intr
+ oduction to C++ for Robotics: Introducing Karim → ROS Nodes (1 h 21)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-23@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:RSND + DRLND: Introduction to C++ for Robotics\; C++ Getting Starte
+ d
+DESCRIPTION:• RSND · Introduction to C++ for Robotics: Rover Control →
+  Challenge! (14 min)\n• DRLND · C++ Getting Started: Introduction → F
+ unction Signatures 1 (2 h 48)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-24@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:DRLND: C++ Getting Started\; C++ Vectors
+DESCRIPTION:• DRLND · C++ Getting Started: Function Signatures 2 → For
+ ge on! (1 h 28)\n• DRLND · C++ Vectors: C++ Vectors → Vectors and For
+  Loops (1 h 39)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-28@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:DRLND: C++ Vectors\; Practical C++\; C++ Object Oriented Programmin
+ g
+DESCRIPTION:• DRLND · C++ Vectors: Math and Vectors → Next Lesson (55 
+ min)\n• DRLND · Practical C++: Introduction to Compilation → Exercise
+ s (1 h 38)\n• DRLND · C++ Object Oriented Programming: Introduction →
+  Using a Class in C++ [Demo] (37 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-29@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:DRLND: C++ Object Oriented Programming
+DESCRIPTION:• DRLND · C++ Object Oriented Programming: Explanation of th
+ e Main.cpp File → Class Variables (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-30@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:DRLND + RSND: C++ Object Oriented Programming\; Intro to Kinematics
+DESCRIPTION:• DRLND · C++ Object Oriented Programming: Class Function De
+ clarations → Running your Program Locally (2 h 36)\n• RSND · Intro to
+  Kinematics: Overview → Degrees of Freedom (26 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2026-12-31@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:RSND: Intro to Kinematics\; Forward and Inverse Kinematics
+DESCRIPTION:• RSND · Intro to Kinematics: Two DoF Arm → Quiz: Reachabl
+ e Workspace (1 h 10)\n• RSND · Forward and Inverse Kinematics: Setting 
+ up the Problem → Composition of Rotations (1 h 45)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-04@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:RSND: Forward and Inverse Kinematics\; Project Robotic Arm Pick  Pl
+ ace
+DESCRIPTION:• RSND · Forward and Inverse Kinematics: Euler Angles from a
+  Rotation Matrix → Wrap Up (2 h 12)\n• RSND · Project Robotic Arm Pic
+ k  Place: Overview → Moveit! Basics (49 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-05@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:RSND: Project Robotic Arm Pick  Place
+DESCRIPTION:• RSND · Project Robotic Arm Pick  Place: Pick and Place Dem
+ o Walkthrough → Project Guide (1 h 51)\n• RSND · Project Robotic Arm 
+ Pick  Place: project work\, session 1 of 7 (1 h 09)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-06@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:RSND: Project Robotic Arm Pick  Place
+DESCRIPTION:• RSND · Project Robotic Arm Pick  Place: project work\, ses
+ sion 2 of 7 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-07@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:RSND: Project Robotic Arm Pick  Place
+DESCRIPTION:• RSND · Project Robotic Arm Pick  Place: project work\, ses
+ sion 3 of 7 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-08@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:RSND: Project Robotic Arm Pick  Place
+DESCRIPTION:• RSND · Project Robotic Arm Pick  Place: project work\, ses
+ sion 4 of 7 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-11@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:RSND: Project Robotic Arm Pick  Place
+DESCRIPTION:• RSND · Project Robotic Arm Pick  Place: project work\, ses
+ sion 5 of 7 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-12@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:RSND: Project Robotic Arm Pick  Place
+DESCRIPTION:• RSND · Project Robotic Arm Pick  Place: project work\, ses
+ sion 6 of 7 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-13@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:RSND: Project Robotic Arm Pick  Place\; Udacity Explores - Human Ro
+ bot Interaction  Robot Ethics
+DESCRIPTION:• RSND · Project Robotic Arm Pick  Place: project work\, ses
+ sion 7 of 7 (51 min)\n• RSND · Udacity Explores - Human Robot Interacti
+ on  Robot Ethics: Introduction → Meet Cory Kidd (1 h 28)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-14@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:RSND: Udacity Explores - Human Robot Interaction  Robot Ethics
+DESCRIPTION:• RSND · Udacity Explores - Human Robot Interaction  Robot E
+ thics: Exclusive: Catalia Health → DO: Lab - Build a Robot Prototype Und
+ er $25 (3 h 07)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-15@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:RSND: Udacity Explores - Human Robot Interaction  Robot Ethics\; Pe
+ rception Overview\; Introduction to 3D Perception\; Calibration\, Filterin
+ g\, and Segmentation
+DESCRIPTION:• RSND · Udacity Explores - Human Robot Interaction  Robot E
+ thics: Feedback Survey (2 min)\n• RSND · Perception Overview: Perceptio
+ n and Robotics → Summary (9 min)\n• RSND · Introduction to 3D Percept
+ ion: 3D Perception → 3D Perception Summary (50 min)\n• RSND · Calibra
+ tion\, Filtering\, and Segmentation: Intro to Calibration\, Filtering\, an
+ d Segmentation → RGBD Calibration in ROS (1 h 00)\n• Catch-up / review
+  (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-18@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:RSND + SFND: Calibration\, Filtering\, and Segmentation\; Welcome t
+ o the Sensor Fusion Engineer Nanodegree Program\; Introduction to Sensor F
+ usion\; Introduction to Lidar and Point Clou
+DESCRIPTION:• RSND · Calibration\, Filtering\, and Segmentation: Point C
+ loud Filtering → Summary (39 min)\n• SFND · Welcome to the Sensor Fus
+ ion Engineer Nanodegree Program: Introduction → Andrei Vatavu (24 min)\n
+ • SFND · Introduction to Sensor Fusion: Sensor Fusion → Kalman Filter
+ s (16 min)\n• SFND · Introduction to Lidar and Point Clouds: Welcome! 
+ → Adjusting Lidar Parameters (1 h 43)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-19@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:SFND: Introduction to Lidar and Point Clouds\; Point Cloud Segmenta
+ tion\; Clustering Obstacles
+DESCRIPTION:• SFND · Introduction to Lidar and Point Clouds: Examining t
+ he Point Cloud → Outro (14 min)\n• SFND · Point Cloud Segmentation: S
+ egmentation → Outro (1 h 18)\n• SFND · Clustering Obstacles: What is 
+ Clustering? → Euclidean Clustering (1 h 37)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-20@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:SFND + RSND: Clustering Obstacles\; Clustering for Segmentation\; W
+ orking with Real PCD
+DESCRIPTION:• SFND · Clustering Obstacles: Bounding Boxes → Outro (10 
+ min)\n• RSND · Clustering for Segmentation: Object Segmentation → Seg
+ mentation Summary (1 h 54)\n• SFND · Working with Real PCD: Load Real P
+ CD → Stream PCD (1 h 08)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-21@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:SFND: Working with Real PCD\; Lidar Obstacle Detection Project
+DESCRIPTION:• SFND · Working with Real PCD: Lidar Obstacle Detection Pro
+ ject → Outro (7 min)\n• SFND · Lidar Obstacle Detection Project: Subm
+ itting Your Project (2 min)\n• SFND · Lidar Obstacle Detection Project:
+  project work\, session 1 of 4 (2 h 51)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-22@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:SFND: Lidar Obstacle Detection Project
+DESCRIPTION:• SFND · Lidar Obstacle Detection Project: project work\, se
+ ssion 2 of 4 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-25@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:SFND: Lidar Obstacle Detection Project
+DESCRIPTION:• SFND · Lidar Obstacle Detection Project: project work\, se
+ ssion 3 of 4 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-26@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:SFND + RSND: Lidar Obstacle Detection Project\; Object Recognition
+DESCRIPTION:• SFND · Lidar Obstacle Detection Project: project work\, se
+ ssion 4 of 4 (2 h 09)\n• RSND · Object Recognition: Intro to Object Rec
+ ognition → Normals Intuition (51 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-27@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:RSND: Object Recognition\; 3D Perception Project
+DESCRIPTION:• RSND · Object Recognition: Support Vector Machine → Comm
+ on Questions (1 h 36)\n• RSND · 3D Perception Project: Project Intro 
+ → Project Summary (57 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-28@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:RSND: 3D Perception Project
+DESCRIPTION:• RSND · 3D Perception Project: project work\, session 1 of 
+ 5 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-01-29@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:RSND: 3D Perception Project
+DESCRIPTION:• RSND · 3D Perception Project: project work\, session 2 of 
+ 5 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-01@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:RSND: 3D Perception Project
+DESCRIPTION:• RSND · 3D Perception Project: project work\, session 3 of 
+ 5 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-02@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:RSND: 3D Perception Project
+DESCRIPTION:• RSND · 3D Perception Project: project work\, session 4 of 
+ 5 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-03@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:RSND: 3D Perception Project
+DESCRIPTION:• RSND · 3D Perception Project: project work\, session 5 of 
+ 5 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-04@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:RSND: Udacity Explores - Soft Robotics
+DESCRIPTION:• RSND · Udacity Explores - Soft Robotics: Introduction → 
+ DO : Lab - Make an Earthworm (3 h 11)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-05@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:RSND: Udacity Explores - Soft Robotics\; Udacity Explores - Robot G
+ rasping
+DESCRIPTION:• RSND · Udacity Explores - Soft Robotics: DO : Lab - Metama
+ terials (1 h 08)\n• RSND · Udacity Explores - Robot Grasping: Introduct
+ ion → DO : Challenge- Build a Gripper (51 min)\n• Catch-up / review (6
+ 0 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-08@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:RSND: Udacity Explores - Robot Grasping\; Introduction to Controls
+DESCRIPTION:• RSND · Udacity Explores - Robot Grasping: DO : Lab- Dex-Ne
+ t 2.0 Code (1 h 01)\n• RSND · Introduction to Controls: Overview of Con
+ trols Engineering → Building a PI Controller (2 h 05)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-09@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:RSND: Introduction to Controls\; Quadrotor Control using PID
+DESCRIPTION:• RSND · Introduction to Controls: PD Control → Wrap Up (2
+  h 44)\n• RSND · Quadrotor Control using PID: Introduction to a Positio
+ nal Controller → Quadrotor Kinematic and Dynamic Model 2 (22 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-10@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:RSND: Quadrotor Control using PID\; Udacity Explores Swarm Robotics
+DESCRIPTION:• RSND · Quadrotor Control using PID: Cascade PID Control 
+ → PID Wrap Up (2 h 58)\n• RSND · Udacity Explores Swarm Robotics: Int
+ roduction (2 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-11@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:RSND: Udacity Explores Swarm Robotics\; Networking in Robotics\; In
+ tro to Neural Networks
+DESCRIPTION:• RSND · Udacity Explores Swarm Robotics: READ : Research Pa
+ pers → DO : Lab - Create a Swarm (2 h 22)\n• RSND · Networking in Rob
+ otics: Skills Recap → Networking & Next Steps (10 min)\n• RSND · Intr
+ o to Neural Networks: Introducing Luis! → Perceptrons (28 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-12@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:RSND: Intro to Neural Networks
+DESCRIPTION:• RSND · Intro to Neural Networks: Why "Neural Networks"? 
+ → Discrete vs Continuous (2 h 08)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-15@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:RSND: Intro to Neural Networks
+DESCRIPTION:• RSND · Intro to Neural Networks: Softmax → Feedforward (
+ 2 h 55)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-16@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:RSND: Intro to Neural Networks\; TensorFlow for Deep Learning
+DESCRIPTION:• RSND · Intro to Neural Networks: Backpropagation → Neura
+ l Networks Wrap Up (27 min)\n• RSND · TensorFlow for Deep Learning: Int
+ roducing Vincent! → Parameter Hyperspace! (2 h 22)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-17@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:RSND: TensorFlow for Deep Learning
+DESCRIPTION:• RSND · TensorFlow for Deep Learning: Quiz: Mini-batch → 
+ Understanding Jupyter Workspaces (3 h 08)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-18@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:RSND: TensorFlow for Deep Learning\; Deep Neural Networks
+DESCRIPTION:• RSND · TensorFlow for Deep Learning: Jupyter Workspace - T
+ ensorFlow (1 h 01)\n• RSND · Deep Neural Networks: Intro to Deep Neural
+  Networks → Quiz: TensorFlow Dropout (1 h 55)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-19@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:RSND: Deep Neural Networks
+DESCRIPTION:• RSND · Deep Neural Networks: Lab: Tensorflow Deep Neural N
+ etwork → Jupyter Workspace - DNN (2 h 03)\n• Catch-up / review (60 min
+ )
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-22@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:DRLND + RSND: Deep Learning with PyTorch\; Convolutional Neural Net
+ works
+DESCRIPTION:• DRLND · Deep Learning with PyTorch: Introducing Mat → Tr
+ ansfer Learning (2 h 38)\n• RSND · Convolutional Neural Networks: Intro
+  To CNNs → Feature Map Sizes (24 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-23@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:RSND: Convolutional Neural Networks
+DESCRIPTION:• RSND · Convolutional Neural Networks: Convolutions continu
+ ed → Lab: Tensorflow CNN (2 h 52)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-24@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:RSND + SFND: Convolutional Neural Networks\; Introduction\; Autonom
+ ous Vehicles and Computer Vision
+DESCRIPTION:• RSND · Convolutional Neural Networks: GPU Workspace Introd
+ uction → CNNs Wrapup (2 h 08)\n• SFND · Introduction: Welcome → Int
+ roduction to Timo (9 min)\n• SFND · Autonomous Vehicles and Computer Vi
+ sion: Levels of Autonomous Driving → Autonomous Vehicle Sensor Sets (45 
+ min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-25@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:SFND: Autonomous Vehicles and Computer Vision\; Engineering a Colli
+ sion Detection System\; Tracking Image Features
+DESCRIPTION:• SFND · Autonomous Vehicles and Computer Vision: Camera Tec
+ hnology Overview → The OpenCV Computer Vision Library (42 min)\n• SFND
+  · Engineering a Collision Detection System: Collision Detection Basics 
+ → Early Fusion vs. Late Fusion (50 min)\n• SFND · Tracking Image Feat
+ ures: Intensity Gradient and Filtering → Descriptor Matching (1 h 37)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-02-26@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:SFND: Tracking Image Features\; Camera Based 2D Feature Tracking
+DESCRIPTION:• SFND · Tracking Image Features: Tracking an Object Across 
+ Images (4 min)\n• SFND · Camera Based 2D Feature Tracking: Mid-Term Pro
+ ject Introduction → Mid-Term Project Workspace and Submission (2 h 00)\n
+ • Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-01@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:SFND: Camera Based 2D Feature Tracking
+DESCRIPTION:• SFND · Camera Based 2D Feature Tracking: project work\, se
+ ssion 1 of 2 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-02@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:SFND: Camera Based 2D Feature Tracking
+DESCRIPTION:• SFND · Camera Based 2D Feature Tracking: project work\, se
+ ssion 2 of 2 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-03@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:RSND: Fully Convolutional Networks\; Lab Semantic Segmentation
+DESCRIPTION:• RSND · Fully Convolutional Networks: Intro → Outro (1 h 
+ 14)\n• RSND · Lab Semantic Segmentation: Intro → Lab: Semantic Segmen
+ tation (1 h 10)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-04@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:RSND: Lab Semantic Segmentation
+DESCRIPTION:• RSND · Lab Semantic Segmentation: Lab: Getting Started →
+  Lab: Encoder (3 h 12)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-05@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:RSND: Lab Semantic Segmentation
+DESCRIPTION:• RSND · Lab Semantic Segmentation: Lab: Batch Normalization
+  → Lab: Decoder (2 h 09)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-08@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:RSND: Lab Semantic Segmentation
+DESCRIPTION:• RSND · Lab Semantic Segmentation: Lab: Layer Concatenation
+  → Jupyter Workspace - Semantic Segmentation (2 h 31)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-09@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:SFND: Combining Camera and Lidar\; Track an Object in 3D Space
+DESCRIPTION:• SFND · Combining Camera and Lidar: Lidar-to-Camera Point P
+ rojection → Creating 3D-Objects (1 h 49)\n• SFND · Track an Object in
+  3D Space: Overview → Performance Evaluation (56 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-10@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:SFND: Track an Object in 3D Space
+DESCRIPTION:• SFND · Track an Object in 3D Space: Final Project Workspac
+ e (1 h 01)\n• SFND · Track an Object in 3D Space: project work\, sessio
+ n 1 of 4 (1 h 59)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-11@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:SFND: Track an Object in 3D Space
+DESCRIPTION:• SFND · Track an Object in 3D Space: project work\, session
+  2 of 4 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-12@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:SFND: Track an Object in 3D Space
+DESCRIPTION:• SFND · Track an Object in 3D Space: project work\, session
+  3 of 4 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-15@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:SFND + RSND: Track an Object in 3D Space\; Final Thoughts from Timo
+ \; Project Follow Me
+DESCRIPTION:• SFND · Track an Object in 3D Space: project work\, session
+  4 of 4 (1 h 01)\n• SFND · Final Thoughts from Timo: Final Thoughts (3 
+ min)\n• RSND · Project Follow Me: Project Intro → Testing your Model 
+ in the Simulator (1 h 59)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-16@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:RSND: Project Follow Me
+DESCRIPTION:• RSND · Project Follow Me: project work\, session 1 of 5 (3
+  h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-17@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:RSND: Project Follow Me
+DESCRIPTION:• RSND · Project Follow Me: project work\, session 2 of 5 (3
+  h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-18@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:RSND: Project Follow Me
+DESCRIPTION:• RSND · Project Follow Me: project work\, session 3 of 5 (3
+  h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-19@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:RSND: Project Follow Me
+DESCRIPTION:• RSND · Project Follow Me: project work\, session 4 of 5 (2
+  h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-22@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:RSND: Project Follow Me
+DESCRIPTION:• RSND · Project Follow Me: project work\, session 5 of 5 (3
+  h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-23@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:RSND: Term 1 Outro\; Udacity Explores - Biologically Inspired Robot
+ s
+DESCRIPTION:• RSND · Term 1 Outro: Outro (6 min)\n• RSND · Udacity Ex
+ plores - Biologically Inspired Robots: Welcome → DO: Lab (2 h 12)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-24@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:RSND: Udacity Explores - Biologically Inspired Robots\; Introductio
+ n to Term 2\; The Jetson TX2\; Interacting with Robotics Hardware
+DESCRIPTION:• RSND · Udacity Explores - Biologically Inspired Robots: La
+ b: Configuration → Lab: Challenge (2 h 04)\n• RSND · Introduction to 
+ Term 2: Term 2 Handoff → Class Schedule (18 min)\n• RSND · The Jetson
+  TX2: Introduction → Recap (21 min)\n• RSND · Interacting with Roboti
+ cs Hardware: Overview → GPIO (18 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-25@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:RSND: Interacting with Robotics Hardware\; Lab Hardware Hello World
+ \; Robotics Sensor Options\; Inference Development
+DESCRIPTION:• RSND · Interacting with Robotics Hardware: Breadboard → 
+ Recap (15 min)\n• RSND · Lab Hardware Hello World: Overview → Recap (
+ 41 min)\n• RSND · Robotics Sensor Options: Overview → Recap (21 min)\
+ n• RSND · Inference Development: Overview → Deploy the Model (1 h 16)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-26@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:RSND: Inference Development\; Inference Applications in Robotics\; 
+ Introduction to Localization\; Kalman Filters
+DESCRIPTION:• RSND · Inference Development: Lab: Nvidia Deployment → R
+ ecap (1 h 02)\n• RSND · Inference Applications in Robotics: Overview 
+ → Recap (22 min)\n• RSND · Introduction to Localization: Localization
+  in Robotics → Overview (13 min)\n• RSND · Kalman Filters: Overview 
+ → Kalman Filter Advantage (18 min)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-29@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:RSND: Kalman Filters
+DESCRIPTION:• RSND · Kalman Filters: 1D Gaussian → Introduction to EKF
+  (3 h 08)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-30@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:RSND + SFND: Kalman Filters\; Introduction\; Radar Principles\; Ran
+ ge-Doppler Estimation\; Clutter\, CFAR\, AoA\; Clustering and Tracking
+DESCRIPTION:• RSND · Kalman Filters: EKF → Recap (22 min)\n• SFND ·
+  Introduction: Welcome! → MATLAB (7 min)\n• SFND · Radar Principles: 
+ Why Use Radar? → What Does a Sensor Fusion Engineer Need to Know? (58 mi
+ n)\n• SFND · Range-Doppler Estimation: Range\, Velocity\, and Angle Res
+ olution → What Kind of Math Do Radar Engineers Use? (55 min)\n• SFND 
+ · Clutter\, CFAR\, AoA: Clutter\, CFAR\, AoA → Angle of Arrival Introdu
+ ction (38 min)\n• SFND · Clustering and Tracking: Clustering and Tracki
+ ng (2 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-03-31@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:SFND: Clustering and Tracking\; Radar Target Generation and Detecti
+ on
+DESCRIPTION:• SFND · Clustering and Tracking: Clustering → MATLAB Sens
+ or Fusion Guided Walkthrough (33 min)\n• SFND · Radar Target Generation
+  and Detection: Project Overview → 2D CFAR (15 min)\n• SFND · Radar T
+ arget Generation and Detection: project work\, session 1 of 4 (2 h 12)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-01@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:SFND: Radar Target Generation and Detection
+DESCRIPTION:• SFND · Radar Target Generation and Detection: project work
+ \, session 2 of 4 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-02@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:SFND: Radar Target Generation and Detection
+DESCRIPTION:• SFND · Radar Target Generation and Detection: project work
+ \, session 3 of 4 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-05@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:SFND: Radar Target Generation and Detection\; Introduction and Sens
+ ors\; Kalman Filters
+DESCRIPTION:• SFND · Radar Target Generation and Detection: project work
+ \, session 4 of 4 (48 min)\n• SFND · Introduction and Sensors: The Bene
+ fits of Sensors → Outro (22 min)\n• SFND · Kalman Filters: Introducti
+ on → Predict Function (1 h 50)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-06@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:SFND: Kalman Filters\; Lidar and Radar Fusion with Kalman Filters i
+ n C++
+DESCRIPTION:• SFND · Kalman Filters: Kalman Filter Code → Conclusion (
+ 1 h 37)\n• SFND · Lidar and Radar Fusion with Kalman Filters in C++: Ka
+ lman Filters in C++ → Kalman Filter Equations in C++ Part 2 (1 h 31)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-07@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:SFND: Lidar and Radar Fusion with Kalman Filters in C++
+DESCRIPTION:• SFND · Lidar and Radar Fusion with Kalman Filters in C++: 
+ State Prediction → EKF Algorithm Generalization (3 h 03)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-08@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:SFND: Lidar and Radar Fusion with Kalman Filters in C++\; Unscented
+  Kalman Filters
+DESCRIPTION:• SFND · Lidar and Radar Fusion with Kalman Filters in C++: 
+ Sensor Fusion General Flow → Outro (51 min)\n• SFND · Unscented Kalma
+ n Filters: Introduction → Generating Sigma Points Assignment 1 (2 h 08)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-09@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:SFND: Unscented Kalman Filters
+DESCRIPTION:• SFND · Unscented Kalman Filters: Generating Sigma Points A
+ ssignment 2 → Sigma Point Prediction Assignment 1 (1 h 53)\n• Catch-up
+  / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-12@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:SFND: Unscented Kalman Filters
+DESCRIPTION:• SFND · Unscented Kalman Filters: Sigma Point Prediction As
+ signment 2 → UKF Update Assignment 2 (3 h 12)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-13@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:SFND: Unscented Kalman Filters\; Unscented Kalman Filter Highway Pr
+ oject
+DESCRIPTION:• SFND · Unscented Kalman Filters: Parameters and Consistenc
+ y → Bonus Round: Sensor Fusion [Optional] (40 min)\n• SFND · Unscente
+ d Kalman Filter Highway Project: Submitting Your Project → Additional Pr
+ oject Details (6 min)\n• SFND · Unscented Kalman Filter Highway Project
+ : project work\, session 1 of 4 (2 h 14)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-14@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:SFND: Unscented Kalman Filter Highway Project
+DESCRIPTION:• SFND · Unscented Kalman Filter Highway Project: project wo
+ rk\, session 2 of 4 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-15@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:SFND: Unscented Kalman Filter Highway Project
+DESCRIPTION:• SFND · Unscented Kalman Filter Highway Project: project wo
+ rk\, session 3 of 4 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-16@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:SFND + RSND: Unscented Kalman Filter Highway Project\; Lab Kalman F
+ ilters
+DESCRIPTION:• SFND · Unscented Kalman Filter Highway Project: project wo
+ rk\, session 4 of 4 (1 h 46)\n• RSND · Lab Kalman Filters: Introduction
+  → Udacity Workspace (12 min)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-19@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:RSND: Lab Kalman Filters\; Monte Carlo Localization\; Build MCL in 
+ C++
+DESCRIPTION:• RSND · Lab Kalman Filters: TurtleBot Gazebo Package → Ou
+ tro (1 h 21)\n• RSND · Monte Carlo Localization: Introduction → Outro
+  (1 h 00)\n• RSND · Build MCL in C++: Introduction → Robot Class (31 
+ min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-20@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:RSND: Build MCL in C++
+DESCRIPTION:• RSND · Build MCL in C++: First Interaction → Particle Fi
+ lter (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-21@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:RSND: Build MCL in C++\; Project Where Am I
+DESCRIPTION:• RSND · Build MCL in C++: Importance Weight → Outro (2 h 
+ 28)\n• RSND · Project Where Am I: Overview → Robot Model: Basic Setup
+  (38 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-22@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:RSND: Project Where Am I
+DESCRIPTION:• RSND · Project Where Am I: Let There Be Sight! → Project
+  Workspace (2 h 55)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-23@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:RSND: Project Where Am I
+DESCRIPTION:• RSND · Project Where Am I: project work\, session 1 of 5 (
+ 2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-26@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:RSND: Project Where Am I
+DESCRIPTION:• RSND · Project Where Am I: project work\, session 2 of 5 (
+ 3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-27@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:RSND: Project Where Am I
+DESCRIPTION:• RSND · Project Where Am I: project work\, session 3 of 5 (
+ 3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-28@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:RSND: Project Where Am I
+DESCRIPTION:• RSND · Project Where Am I: project work\, session 4 of 5 (
+ 3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-29@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:RSND: Project Where Am I\; Introduction to Mapping and SLAM\; Occup
+ ancy Grid Mapping
+DESCRIPTION:• RSND · Project Where Am I: project work\, session 5 of 5 (
+ 1 h 00)\n• RSND · Introduction to Mapping and SLAM: Introduction → SL
+ AM (8 min)\n• RSND · Occupancy Grid Mapping: Introduction → Occupancy
+  Grid Mapping Algorithm (1 h 56)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-04-30@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:RSND: Occupancy Grid Mapping\; Grid-based FastSLAM
+DESCRIPTION:• RSND · Occupancy Grid Mapping: Inverse Sensor Model → Ou
+ tro (1 h 48)\n• RSND · Grid-based FastSLAM: Introduction → Online SLA
+ M (13 min)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-03@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:RSND: Grid-based FastSLAM\; GraphSLAM\; Project Map My World Robot
+DESCRIPTION:• RSND · Grid-based FastSLAM: Full SLAM → Outro (1 h 23)\n
+ • RSND · GraphSLAM: Introduction → Outro (1 h 22)\n• RSND · Projec
+ t Map My World Robot: Project Introduction → Extending your Robot Creati
+ on - Launch Files (27 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-04@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:RSND: Project Map My World Robot
+DESCRIPTION:• RSND · Project Map My World Robot: Debugging in ROS - Tran
+ sform Frames → Common Questions (56 min)\n• RSND · Project Map My Wor
+ ld Robot: project work\, session 1 of 5 (2 h 04)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-05@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:RSND: Project Map My World Robot
+DESCRIPTION:• RSND · Project Map My World Robot: project work\, session 
+ 2 of 5 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-06@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:RSND: Project Map My World Robot
+DESCRIPTION:• RSND · Project Map My World Robot: project work\, session 
+ 3 of 5 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-07@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:RSND: Project Map My World Robot
+DESCRIPTION:• RSND · Project Map My World Robot: project work\, session 
+ 4 of 5 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-10@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:RSND + DRLND: Project Map My World Robot\; Welcome to Deep Reinforc
+ ement Learning\; Learning Plan\; Introduction to RL
+DESCRIPTION:• RSND · Project Map My World Robot: project work\, session 
+ 5 of 5 (1 h 56)\n• DRLND · Welcome to Deep Reinforcement Learning: Welc
+ ome to the Deep Reinforcement Learning Nanodegree → Community Guidelines
+  (30 min)\n• DRLND · Learning Plan: Learning Plan → Student Resources
+  (27 min)\n• DRLND · Introduction to RL: Introduction → The Setting (
+ 15 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-11@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:DRLND + RSND: Introduction to RL\; Intro to RL for Robotics\; The R
+ L Framework The Problem\; The RL Framework The Solution
+DESCRIPTION:• DRLND · Introduction to RL: Resources (3 min)\n• RSND ·
+  Intro to RL for Robotics: Introduction → Lesson Roadmap (14 min)\n• D
+ RLND · The RL Framework The Problem: Introduction → Summary (2 h 10)\n
+ • DRLND · The RL Framework The Solution: Introduction → Quiz: State-V
+ alue Functions (43 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-12@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:DRLND: The RL Framework The Solution\; Dynamic Programming\; Monte 
+ Carlo Methods
+DESCRIPTION:• DRLND · The RL Framework The Solution: Optimality → Summ
+ ary (28 min)\n• DRLND · Dynamic Programming: Introduction → Summary (
+ 1 h 35)\n• DRLND · Monte Carlo Methods: Review → OpenAI Gym: BlackJac
+ kEnv (59 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-13@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:DRLND: Monte Carlo Methods\; Temporal-Difference Methods\; Solve Op
+ enAI Gym's Taxi-v2 Task
+DESCRIPTION:• DRLND · Monte Carlo Methods: Workspace - Introduction → 
+ Summary (1 h 28)\n• DRLND · Temporal-Difference Methods: Introduction 
+ → Summary (1 h 13)\n• DRLND · Solve OpenAI Gym's Taxi-v2 Task: Introd
+ uction → Instructions (19 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-14@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:DRLND: Solve OpenAI Gym's Taxi-v2 Task
+DESCRIPTION:• DRLND · Solve OpenAI Gym's Taxi-v2 Task: Mini Project (2 m
+ in)\n• DRLND · Solve OpenAI Gym's Taxi-v2 Task: project work\, session 
+ 1 of 2 (1 h 58)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-17@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:DRLND + RSND: Solve OpenAI Gym's Taxi-v2 Task\; Q-Learning Lab
+DESCRIPTION:• DRLND · Solve OpenAI Gym's Taxi-v2 Task: project work\, se
+ ssion 2 of 2 (1 h 02)\n• RSND · Q-Learning Lab: Introduction (1 h 06)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-18@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:RSND: Q-Learning Lab
+DESCRIPTION:• RSND · Q-Learning Lab: Q-Learning Algorithm → Q-Learning
+  Example (2 h 19)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-19@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:RSND: Q-Learning Lab
+DESCRIPTION:• RSND · Q-Learning Lab: OpenAI Gym → Recap (3 h 11)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-20@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:DRLND + RSND: RL in Continuous Spaces\; What's Next\; Cloud Computi
+ ng\; Udacity Workspaces\; Deep RL\; Study Plan\; Deep Q-Networks
+DESCRIPTION:• DRLND · RL in Continuous Spaces: Introducing Arpan → Sum
+ mary (1 h 02)\n• DRLND · What's Next: Congratulations! → What can you
+  do now? (6 min)\n• DRLND · Cloud Computing: Overview → Test the Inst
+ ance (18 min)\n• DRLND · Udacity Workspaces: Overview → Workspaces: B
+ est Practices (11 min)\n• RSND · Deep RL: Introduction → Recap (41 mi
+ n)\n• DRLND · Study Plan: Study Plan → Deep RL for Robotics (7 min)\n
+ • DRLND · Deep Q-Networks: From RL to Deep RL → Fixed Q-Targets (46 m
+ in)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-21@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:DRLND + RSND: Deep Q-Networks\; DQN Lab
+DESCRIPTION:• DRLND · Deep Q-Networks: Deep Q-Learning Algorithm → Sum
+ mary (35 min)\n• RSND · DQN Lab: Introduction (1 h 06)\n• Catch-up / 
+ review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-24@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:RSND: DQN Lab
+DESCRIPTION:• RSND · DQN Lab: PyTorch Intro → PyTorch Part 1 (2 h 14)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-25@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:RSND: DQN Lab
+DESCRIPTION:• RSND · DQN Lab: PyTorch Part 2 → Recap (3 h 09)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-26@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:DRLND: Deep RL for Robotics\; Navigation
+DESCRIPTION:• DRLND · Deep RL for Robotics: Introduction → Summary (48
+  min)\n• DRLND · Navigation: Unity ML-Agents → (Optional) Challenge: 
+ Learning from Pixels (34 min)\n• DRLND · Navigation: project work\, ses
+ sion 1 of 6 (1 h 39)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-27@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:DRLND: Navigation
+DESCRIPTION:• DRLND · Navigation: project work\, session 2 of 6 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-28@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:DRLND: Navigation
+DESCRIPTION:• DRLND · Navigation: project work\, session 3 of 6 (2 h 00)
+ \n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-05-31@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:DRLND: Navigation
+DESCRIPTION:• DRLND · Navigation: project work\, session 4 of 6 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-01@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:DRLND: Navigation
+DESCRIPTION:• DRLND · Navigation: project work\, session 5 of 6 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-02@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:DRLND + RSND: Navigation\; Deep RL Manipulator\; Project Deep RL Ar
+ m Manipulation
+DESCRIPTION:• DRLND · Navigation: project work\, session 6 of 6 (1 h 21)
+ \n• RSND · Deep RL Manipulator: Introduction → Recap (52 min)\n• RS
+ ND · Project Deep RL Arm Manipulation: Overview → Additional Project Ch
+ allenges (26 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-03@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:RSND: Project Deep RL Arm Manipulation
+DESCRIPTION:• RSND · Project Deep RL Arm Manipulation: Project Workspace
+  (1 h 01)\n• RSND · Project Deep RL Arm Manipulation: project work\, se
+ ssion 1 of 6 (1 h 59)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-04@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:RSND: Project Deep RL Arm Manipulation
+DESCRIPTION:• RSND · Project Deep RL Arm Manipulation: project work\, se
+ ssion 2 of 6 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-07@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:RSND: Project Deep RL Arm Manipulation
+DESCRIPTION:• RSND · Project Deep RL Arm Manipulation: project work\, se
+ ssion 3 of 6 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-08@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:RSND: Project Deep RL Arm Manipulation
+DESCRIPTION:• RSND · Project Deep RL Arm Manipulation: project work\, se
+ ssion 4 of 6 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-09@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:RSND: Project Deep RL Arm Manipulation
+DESCRIPTION:• RSND · Project Deep RL Arm Manipulation: project work\, se
+ ssion 5 of 6 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-10@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:RSND + DRLND: Project Deep RL Arm Manipulation\; Study Plan\; Intro
+ duction to Policy-Based Methods\; Policy Gradient Methods
+DESCRIPTION:• RSND · Project Deep RL Arm Manipulation: project work\, se
+ ssion 6 of 6 (1 h 01)\n• DRLND · Study Plan: Study Plan (2 min)\n• DR
+ LND · Introduction to Policy-Based Methods: Policy-Based Methods → Summ
+ ary (1 h 00)\n• DRLND · Policy Gradient Methods: What are Policy Gradie
+ nt Methods? → Summary (58 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-11@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:DRLND: Proximal Policy Optimization\; Actor-Critic Methods
+DESCRIPTION:• DRLND · Proximal Policy Optimization: Instructor Introduct
+ ion → pong with PPO (workspace) (1 h 35)\n• DRLND · Actor-Critic Meth
+ ods: Introduction → Policy-based\, Value-Based\, and Actor-Critic (28 mi
+ n)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-14@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:DRLND: Actor-Critic Methods\; Continuous Control
+DESCRIPTION:• DRLND · Actor-Critic Methods: A Basic Actor-Critic Agent 
+ → Summary (1 h 23)\n• DRLND · Continuous Control: Unity ML-Agents →
+  (Optional) Challenge: Crawl (41 min)\n• DRLND · Continuous Control: pr
+ oject work\, session 1 of 8 (56 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-15@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:DRLND: Continuous Control
+DESCRIPTION:• DRLND · Continuous Control: project work\, session 2 of 8 
+ (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-16@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:DRLND: Continuous Control
+DESCRIPTION:• DRLND · Continuous Control: project work\, session 3 of 8 
+ (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-17@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:DRLND: Continuous Control
+DESCRIPTION:• DRLND · Continuous Control: project work\, session 4 of 8 
+ (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-18@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:DRLND: Continuous Control
+DESCRIPTION:• DRLND · Continuous Control: project work\, session 5 of 8 
+ (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-21@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:DRLND: Continuous Control
+DESCRIPTION:• DRLND · Continuous Control: project work\, session 6 of 8 
+ (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-22@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:DRLND: Continuous Control
+DESCRIPTION:• DRLND · Continuous Control: project work\, session 7 of 8 
+ (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-23@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:DRLND: Continuous Control\; Study Plan\; Introduction to Multi-Agen
+ t RL\; Case Study AlphaZero
+DESCRIPTION:• DRLND · Continuous Control: project work\, session 8 of 8 
+ (4 min)\n• DRLND · Study Plan: Study Plan (2 min)\n• DRLND · Introdu
+ ction to Multi-Agent RL: Introducing Chhavi → MADDPG - Lab (2 h 39)\n•
+  DRLND · Case Study AlphaZero: AlphaZero Preview → Monte Carlo Tree Sea
+ rch 1 - Random Sampling (19 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-24@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:DRLND: Case Study AlphaZero\; Collaboration and Competition
+DESCRIPTION:• DRLND · Case Study AlphaZero: Monte Carlo Tree Search 2 - 
+ Expansion and Back-propagation → Advanced TicTacToe using AlphaZero (1 h
+  30)\n• DRLND · Collaboration and Competition: Unity ML-Agents → (Opt
+ ional) Challenge: Play Soccer (28 min)\n• DRLND · Collaboration and Com
+ petition: project work\, session 1 of 8 (1 h 02)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-25@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:DRLND: Collaboration and Competition
+DESCRIPTION:• DRLND · Collaboration and Competition: project work\, sess
+ ion 2 of 8 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-28@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:DRLND: Collaboration and Competition
+DESCRIPTION:• DRLND · Collaboration and Competition: project work\, sess
+ ion 3 of 8 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-29@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:DRLND: Collaboration and Competition
+DESCRIPTION:• DRLND · Collaboration and Competition: project work\, sess
+ ion 4 of 8 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-06-30@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:DRLND: Collaboration and Competition
+DESCRIPTION:• DRLND · Collaboration and Competition: project work\, sess
+ ion 5 of 8 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-01@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:DRLND: Collaboration and Competition
+DESCRIPTION:• DRLND · Collaboration and Competition: project work\, sess
+ ion 6 of 8 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-02@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:DRLND: Collaboration and Competition
+DESCRIPTION:• DRLND · Collaboration and Competition: project work\, sess
+ ion 7 of 8 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-05@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:DRLND + RSND: Collaboration and Competition\; Intro to Path Plannin
+ g and Navigation\; Classic Path Planning
+DESCRIPTION:• DRLND · Collaboration and Competition: project work\, sess
+ ion 8 of 8 (58 min)\n• RSND · Intro to Path Planning and Navigation: Le
+ sson Overview → Applications (5 min)\n• RSND · Classic Path Planning:
+  Introduction to Path Planning → Depth-First Search (2 h 01)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-06@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:RSND: Classic Path Planning\; Lab Path Planning
+DESCRIPTION:• RSND · Classic Path Planning: Uniform Cost Search → Disc
+ rete Planning Wrap-Up (34 min)\n• RSND · Lab Path Planning: Introductio
+ n → A*: Shortest Path (2 h 32)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-07@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:RSND: Lab Path Planning
+DESCRIPTION:• RSND · Lab Path Planning: Comparison (2 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-08@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:RSND: Lab Path Planning
+DESCRIPTION:• RSND · Lab Path Planning: A*: Real-World Map (5 h 17)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-09@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:RSND: Lab Path Planning\; Sample-Based and Probabilistic Path Plann
+ ing\; Research in Navigation\; Project Home Service Robot
+DESCRIPTION:• RSND · Lab Path Planning: A*: Visualization → Udacity Wo
+ rkspace (5 min)\n• RSND · Sample-Based and Probabilistic Path Planning:
+  Introduction to Sample-Based & Probabilistic Path Planning → Probabilis
+ tic Path Planning Wrap-Up (1 h 04)\n• RSND · Research in Navigation: In
+ troduction → Challenges in RL Navigation (26 min)\n• RSND · Project H
+ ome Service Robot: Introduction → Catkin Workspace (33 min)\n• Catch-u
+ p / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-12@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:RSND: Project Home Service Robot
+DESCRIPTION:• RSND · Project Home Service Robot: Building Editor → Put
+ ting it all Together (1 h 48)\n• RSND · Project Home Service Robot: pro
+ ject work\, session 1 of 7 (1 h 12)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-13@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:RSND: Project Home Service Robot
+DESCRIPTION:• RSND · Project Home Service Robot: project work\, session 
+ 2 of 7 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-14@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:RSND: Project Home Service Robot
+DESCRIPTION:• RSND · Project Home Service Robot: project work\, session 
+ 3 of 7 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-15@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:RSND: Project Home Service Robot
+DESCRIPTION:• RSND · Project Home Service Robot: project work\, session 
+ 4 of 7 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-16@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:RSND: Project Home Service Robot
+DESCRIPTION:• RSND · Project Home Service Robot: project work\, session 
+ 5 of 7 (2 h 00)\n• Catch-up / review (60 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-19@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:RSND: Project Home Service Robot
+DESCRIPTION:• RSND · Project Home Service Robot: project work\, session 
+ 6 of 7 (3 h 00)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-20@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:RSND + DRLND: Project Home Service Robot\; Completing the Program\;
+  C++ Intro to Optimization\; C++ Optimization Practice
+DESCRIPTION:• RSND · Project Home Service Robot: project work\, session 
+ 7 of 7 (48 min)\n• RSND · Completing the Program: Congratulations! → 
+ What's next? (5 min)\n• DRLND · C++ Intro to Optimization: Course Intro
+ duction → Outro (1 h 17)\n• DRLND · C++ Optimization Practice: Introd
+ uction → Exercise: References (50 min)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-kit-2027-07-21@caleblivingstone.xyz
+DTSTAMP:20261213T012818Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:DRLND + SFND: C++ Optimization Practice\; Industry Research\; Auton
+ omous Systems Interview Practice
+DESCRIPTION:• DRLND · C++ Optimization Practice: Sebastian's Synchroniza
+ tion Story → Speed Challenge (11 min)\n• SFND · Industry Research: Se
+ lf-Reflection: Design Your Blueprint for Success → Keep the Conversation
+  Going (43 min)\n• SFND · Autonomous Systems Interview Practice: Welcom
+ e to the Course! → General Questions (1 h 23)
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

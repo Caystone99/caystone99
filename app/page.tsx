@@ -5,11 +5,13 @@ import Marble from "@/components/Marble";
 import NoteList from "@/components/NoteList";
 import Shell from "@/components/Shell";
 import Swarm from "@/components/Swarm";
+import ThisWeek from "@/components/ThisWeek";
 import Work from "@/components/Work";
 import { person } from "@/lib/content";
 import { countsByTopic, publishedNotes } from "@/lib/db";
 
-// Weather refreshes every 15 minutes; publishing a note refreshes the page straight away.
+// Weather (and which day of the study week it is) refreshes every 15 minutes; publishing a note refreshes the page
+// straight away.
 export const revalidate = 900;
 
 export default async function Home() {
@@ -50,6 +52,8 @@ export default async function Home() {
         </div>
         <Bench notes={counts} />
       </section>
+
+      <ThisWeek />
 
       <section className="section" aria-labelledby="notes">
         <div className="section-head">

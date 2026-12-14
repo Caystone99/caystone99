@@ -693,3 +693,26 @@ select.input { appearance: none; background-image: linear-gradient(45deg, transp
 .swatch-default { background: none; border: 1px dashed var(--ink-3); box-shadow: none; }
 .swatch-default.is-on { border: 2px solid var(--ink-2); }
 @media (max-width: 760px) { .graph-edit { grid-template-columns: 1fr; } }
+
+/* ---------- This week ---------- */
+/* The study week from the course timetable: five days, today marked, a colour for each course. */
+.tone-go { --tone: var(--go); } .tone-read { --tone: var(--read); } .tone-explore { --tone: var(--explore); }
+.week-courses { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: -12px 0 22px; padding: 0; list-style: none; font-family: var(--font-mono), monospace; font-size: 12px; color: var(--ink-2); }
+.week-course { display: inline-flex; align-items: center; gap: 8px; }
+.week-course::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--tone); }
+.week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.week-day { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 14px 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--glass); }
+.week-day.is-today { border-color: color-mix(in srgb, var(--accent) 55%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 25%, transparent); }
+.week-day.is-past { opacity: 0.55; }
+.week-date { display: flex; align-items: baseline; gap: 8px; margin: 0; font-family: var(--font-mono), monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); }
+.week-today { color: var(--accent); }
+.week-total { margin-left: auto; color: var(--ink-3); text-transform: none; letter-spacing: 0; }
+.week-items { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.week-item { display: flex; flex-direction: column; gap: 2px; padding-left: 10px; border-left: 2px solid var(--tone, var(--line-2)); }
+.week-item.is-review { --tone: var(--line-2); }
+.week-unit { color: var(--ink); font-size: 14px; line-height: 1.35; }
+.week-detail { color: var(--ink-2); font-size: 13px; line-height: 1.4; }
+.week-time { font-family: var(--font-mono), monospace; font-size: 11px; color: var(--ink-3); }
+.week-rest { margin: 0; color: var(--ink-3); font-family: var(--font-serif), serif; font-style: italic; }
+@media (max-width: 1000px) { .week { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .week { grid-template-columns: 1fr; } }
