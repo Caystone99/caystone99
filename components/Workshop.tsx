@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { bench, work, type Entry } from "@/lib/content";
+import { bench, work } from "@/lib/content";
 import { cotonouClock, type Clock } from "@/lib/clock";
 import type { Weather } from "@/lib/weather";
+import Stations from "./Stations";
+import ThemeSwitch from "./ThemeSwitch";
 
 // The home page: my bench, drawn. Each thing on it is something I'm building, reading or running; hover
 // to see what it is, click to open it. The window shows the sky where I am as it is now (time of day and weather), and the
@@ -61,12 +62,16 @@ function Obj({ k, children }: { k: string; children: ReactNode }) {
   );
 }
 
-export default function Workshop({ weather, clock: first, notes }: { weather: Weather; clock: Clock; notes: Record<string, number> }) {
-  const router = useRouter();
+export type Sheets = Record<string, { title: string; kicker: string; body: ReactNode }>;
+
+const NAV = [["week", "This week"], ["notes", "Notes"], ["works", "Works"], ["hello", "Hello"]] as const;
+
+export default function Workshop({ weather, clock: first, notes, sheets, name }: { weather: Weather; clock: Clock; notes: Record<string, number>; sheets: Sheets; name: string }) {
   const [clock, setClock] = useState(first);
   const [hover, setHover] = useState<string | null>(null);
-  const [open, setOpen] = useState<Entry | null>(null);
-  const panel = useRef<HTMLDivElement>(null);
+  const [sheet, setSheet] = useState<string | null>(null);
+  const [closing, setClosing] = useState(false);
+  const stage = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const tick = () => setClock(cotonouClock());
@@ -75,20 +80,25 @@ export default function Workshop({ weather, clock: first, notes }: { weather: We
     return () => clearInterval(t);
   }, []);
 
+  // On a narrow screen the room is wider than the screen: start in the middle, at the laptop.
   useEffect(() => {
-    if (!open) return;
-    panel.current?.focus();
-    const esc = (e: KeyboardEvent) => e.key === "Escape" && setOpen(null);
+    const el = stage.current;
+    if (el && el.scrollWidth > el.clientWidth) el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+  }, []);
+
+  const close = useCallback(() => {
+    setClosing(true);
+    setTimeout(() => { setSheet(null); setClosing(false); }, 260);
+  }, []);
+
+  useEffect(() => {
+    if (!sheet) return;
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && close();
     addEventListener("keydown", esc);
     return () => removeEventListener("keydown", esc);
-  }, [open]);
+  }, [sheet, close]);
 
-  const act = useCallback((key: string) => {
-    if (key === "notes") return router.push("/notes");
-    if (key === "works") return router.push("/works");
-    if (key === "week") return document.getElementById("this-week")?.scrollIntoView({ behavior: "smooth", block: "start" });
-    setOpen(entry(key));
-  }, [router]);
+  const act = useCallback((key: string) => { setClosing(false); setSheet(key); }, []);
 
   const time = timeOf(clock.hour);
   const sky = weather?.sky ?? "clear";
@@ -97,12 +107,27 @@ export default function Workshop({ weather, clock: first, notes }: { weather: We
 
   const tag = hover ? SPOTS[hover] : null;
   const tagW = tag ? Math.max(tag.label.length * 12.5, tag.sub.length * 8.4) + 40 : 0;
+  const open = sheet ? bench.find((e) => e.key === sheet) ?? null : null;
+  const page = sheet && !open ? sheets[sheet] : null;
 
   return (
-    <Scene.Provider value={{ hover, open: open?.key ?? null, act, setHover }}>
-    <div className="ws" data-time={time} data-sky={sky}>
-      <div className="ws-stage">
-        <svg viewBox="0 0 1600 960" className="ws-svg" role="group" aria-label="My bench. Hover or tab through the things on it.">
+    <Scene.Provider value={{ hover, open: sheet, act, setHover }}>
+    <div className={`ws${sheet ? " has-sheet" : ""}`} data-time={time} data-sky={sky}>
+      <nav className="ws-nav" aria-label="Site">
+        <button className="ws-nav-name" onClick={() => act("hello")}>{name}</button>
+        <div className="ws-nav-links">
+          {NAV.map(([k, label]) => (
+            <button key={k} className={sheet === k ? "is-on" : undefined} onClick={() => (sheet === k ? close() : act(k))}>{label}</button>
+          ))}
+        </div>
+        <div className="ws-nav-end">
+          <Stations weather={weather} />
+          <ThemeSwitch />
+        </div>
+      </nav>
+
+      <div className="ws-stage" ref={stage}>
+        <svg viewBox="0 -90 1600 1050" preserveAspectRatio="xMidYMid slice" className="ws-svg" role="group" aria-label="My bench. Hover or tab through the things on it.">
           <defs>
             <linearGradient id="ws-sky" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" style={{ stopColor: "var(--sky-a)" }} />
@@ -131,9 +156,9 @@ export default function Workshop({ weather, clock: first, notes }: { weather: We
 
           <g stroke="var(--ws-ink)" strokeWidth="4" strokeLinejoin="round" strokeLinecap="round">
             {/* The room. */}
-            <rect x="0" y="0" width="1600" height="700" className="f-wall" stroke="none" />
-            <rect x="0" y="0" width="1600" height="700" fill="url(#ws-paper)" stroke="none" />
-            <rect x="0" y="700" width="1600" height="260" className="f-floor" stroke="none" />
+            <rect x="-200" y="-300" width="2000" height="1000" className="f-wall" stroke="none" />
+            <rect x="-200" y="-300" width="2000" height="1000" fill="url(#ws-paper)" stroke="none" />
+            <rect x="-200" y="700" width="2000" height="400" className="f-floor" stroke="none" />
             <path d="M0 772H1600M0 852H1600M0 932H1600M210 700v72M760 772v80M1130 700v72M420 852v80M1340 852v80" className="ws-thin" fill="none" />
             <rect x="-10" y="688" width="1620" height="16" className="f-wood2" />
 
@@ -445,33 +470,57 @@ export default function Workshop({ weather, clock: first, notes }: { weather: We
             </g>
           )}
         </svg>
-
-        {open && (
-          <div className="ws-panel" ref={panel} tabIndex={-1} role="dialog" aria-label={open.title}>
-            <button className="ws-close" onClick={() => setOpen(null)} aria-label="Close">×</button>
-            <p className="card-meta"><span>{open.no}</span><span className={`status status-${open.status === "Building" ? "go" : open.status === "In progress" ? "work" : open.status === "Reading" ? "read" : "explore"}`}>{open.status}</span></p>
-            <h3 className="ws-panel-title">{open.title}</h3>
-            <p className="ws-panel-text">{open.body}</p>
-            <p className="card-note">{open.margin}</p>
-            <div className="card-links">
-              {open.link && <a className="card-link" href={open.link.href} target="_blank" rel="noopener">{open.link.label}<span aria-hidden="true">↗</span></a>}
-              {notes[open.key] ? <Link className="card-link" href={`/notes?topic=${open.key}`}>{notes[open.key]} note{notes[open.key] > 1 ? "s" : ""}<span aria-hidden="true">→</span></Link> : null}
-            </div>
-          </div>
-        )}
       </div>
 
-      {/* The same things as a list: for small screens, keyboards and anyone who'd rather read. */}
-      <ul className="ws-index" aria-label="On the bench">
-        {bench.map((e) => (
-          <li key={e.key}>
-            <button className={open?.key === e.key ? "is-open" : undefined} onClick={() => act(e.key)} onMouseEnter={() => setHover(e.key)} onMouseLeave={() => setHover(null)}>
-              <span className="ws-index-no">{e.no}</span>{e.title}
-            </button>
-          </li>
-        ))}
-      </ul>
+      {!sheet && <p className="ws-hint" aria-hidden="true"><span className="ws-hint-wide">Click anything on the bench</span><span className="ws-hint-narrow">Swipe to look around · tap anything</span></p>}
+
+      {sheet && (
+        <>
+          <div className={`ws-backdrop${closing ? " is-closing" : ""}`} onClick={close} />
+          <Sheet key={sheet} closing={closing} onClose={close} label={open?.title ?? page?.title ?? ""}>
+            {open ? (
+              <>
+                <p className="ws-kicker"><span>{open.no}</span><span className={`status status-${open.status === "Building" ? "go" : open.status === "In progress" ? "work" : open.status === "Reading" ? "read" : "explore"}`}>{open.status}</span></p>
+                <h2 className="ws-sheet-title">{open.title}</h2>
+                <p className="ws-sheet-text">{open.body}</p>
+                <p className="card-note">{open.margin}</p>
+                <div className="card-links">
+                  {open.link && <a className="card-link" href={open.link.href} target="_blank" rel="noopener">{open.link.label}<span aria-hidden="true">↗</span></a>}
+                  {notes[open.key] ? <Link className="card-link" href={`/notes?topic=${open.key}`}>{notes[open.key]} note{notes[open.key] > 1 ? "s" : ""}<span aria-hidden="true">→</span></Link> : null}
+                </div>
+              </>
+            ) : page ? (
+              <>
+                <p className="ws-kicker"><span>{page.kicker}</span></p>
+                <h2 className="ws-sheet-title">{page.title}</h2>
+                {page.body}
+              </>
+            ) : null}
+          </Sheet>
+        </>
+      )}
     </div>
     </Scene.Provider>
+  );
+}
+
+// A sheet that rises from the bottom. Drag its handle (or the top of it) down to close, or press Escape.
+function Sheet({ children, closing, onClose, label }: { children: ReactNode; closing: boolean; onClose: () => void; label: string }) {
+  const el = useRef<HTMLDivElement>(null);
+  const drag = useRef<{ y: number; dy: number } | null>(null);
+  const [dy, setDy] = useState(0);
+  useEffect(() => { el.current?.focus(); }, []);
+  const down = (e: React.PointerEvent) => { drag.current = { y: e.clientY, dy: 0 }; (e.target as Element).setPointerCapture(e.pointerId); };
+  const move = (e: React.PointerEvent) => { if (!drag.current) return; drag.current.dy = Math.max(0, e.clientY - drag.current.y); setDy(drag.current.dy); };
+  const up = () => { const d = drag.current?.dy ?? 0; drag.current = null; if (d > 90) onClose(); else setDy(0); };
+  return (
+    <div
+      ref={el} className={`ws-sheet${closing ? " is-closing" : ""}${dy ? " is-dragging" : ""}`} role="dialog" aria-modal="true" aria-label={label} tabIndex={-1}
+      style={dy ? { transform: `translateY(${dy}px)` } : undefined}
+    >
+      <div className="ws-grab" onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}><span /></div>
+      <button className="ws-close" onClick={onClose} aria-label="Close">×</button>
+      <div className="ws-sheet-body">{children}</div>
+    </div>
   );
 }

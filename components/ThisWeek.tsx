@@ -4,16 +4,16 @@ const day = (date: string, opts: Intl.DateTimeFormatOptions) => new Intl.DateTim
 
 // The week's study, day by day, from the course timetable. Today is marked; days already done are quieter. Each
 // item's colour says which course it's from (the legend above names them).
-export default function ThisWeek() {
+export default function ThisWeek({ bare }: { bare?: boolean } = {}) {
   const w = week();
   if (!w) return null;
   const first = w.days[0].date, last = w.days[4].date;
   const range = `${day(first, { day: "numeric", ...(first.slice(5, 7) !== last.slice(5, 7) ? { month: "long" } : {}) })}–${day(last, { day: "numeric", month: "long" })}`;
 
   return (
-    <section className="section" aria-labelledby="this-week">
+    <section className={bare ? "week-bare" : "section"} aria-labelledby={bare ? undefined : "this-week"}>
       <div className="section-head">
-        <h2 id="this-week" className="h2">{w.next ? "Next week" : "This week"}</h2>
+        {!bare && <h2 id="this-week" className="h2">{w.next ? "Next week" : "This week"}</h2>}
         <p className="section-note">What I&apos;m studying, day by day: {range}, {duration(w.minutes)} in all.</p>
       </div>
       <ul className="week-courses" aria-label="Courses">
