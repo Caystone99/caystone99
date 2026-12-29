@@ -119,6 +119,7 @@ export const work: {
     { name: "PASSR", for: "partyra", what: "The operating system for a venue: tickets, tables, guest lists, promoters and a CRM that builds itself, under the venue's own brand.", href: "https://passr.partyra.com" },
     { name: "Murales", what: "Every artist gets a room at yourname.murales.space: walls to hang their work along, and sell it from where it hangs.", href: "https://murales.space" },
     { name: "NotchKit", what: "Turns a Mac's notch into a home for music, the calendar, timers, a shelf, the clipboard and a private AI assistant.", href: "https://notch.caleblivingstone.xyz" },
+    { name: "Atelier", what: "A canvas for AI on the Mac: describe a screen, a thumbnail or a 3D object and a local model (or your own Claude, OpenAI or OpenRouter key) builds it live; then refine it by talking, clicking parts and dragging sliders.", href: "https://atelier.caleblivingstone.xyz" },
   ],
 };
 

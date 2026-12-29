@@ -16,6 +16,7 @@ export default async function Shell({ children }: { children: ReactNode }) {
         <header className="top">
           <nav className="top-nav" aria-label="Site">
             <Link href="/" className="handle">{person.name}</Link>
+            <Link href="/works" className="top-link">Works</Link>
             <Link href="/notes" className="top-link">Notes</Link>
           </nav>
           <div className="top-end">
@@ -27,6 +28,7 @@ export default async function Shell({ children }: { children: ReactNode }) {
         <footer className="foot">
           <p className="foot-name">{person.name}<span className="foot-handle">@{person.handle}</span></p>
           <ul className="foot-links">
+            <li><Link href="/works">Works</Link></li>
             <li><Link href="/notes">Notes</Link></li>
             {elsewhere.map((l) => <li key={l.label}><a href={l.href} rel="me noopener" target="_blank">{l.label}<span aria-hidden="true">↗</span></a></li>)}
           </ul>

@@ -67,7 +67,7 @@ export default async function Home() {
       <section className="section" aria-labelledby="work">
         <div className="section-head">
           <h2 id="work" className="h2">Work</h2>
-          <p className="section-note">Where I work, and what I&apos;ve shipped for each.</p>
+          <Link href="/works" className="section-link">All works<span aria-hidden="true">→</span></Link>
         </div>
 
         <Work />
