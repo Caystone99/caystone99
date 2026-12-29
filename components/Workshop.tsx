@@ -6,7 +6,7 @@ import { bench, work } from "@/lib/content";
 import { cotonouClock, type Clock } from "@/lib/clock";
 import type { Weather } from "@/lib/weather";
 import Stations from "./Stations";
-import ThemeSwitch from "./ThemeSwitch";
+import ThemeSwitch, { flipTheme } from "./ThemeSwitch";
 
 // The home page: my bench, drawn. Each thing on it is something I'm building, reading or running; hover
 // to see what it is, click to open it. The window shows the sky where I am as it is now (time of day and weather), and the
@@ -16,14 +16,14 @@ type Time = "dawn" | "day" | "dusk" | "night";
 
 const timeOf = (h: number): Time => (h >= 5.5 && h < 7 ? "dawn" : h >= 7 && h < 17.5 ? "day" : h >= 17.5 && h < 19 ? "dusk" : "night");
 
-type Spot = { label: string; sub: string; tag: [number, number] };
+type Spot = { label: string; sub: string; tag: [number, number]; below?: boolean };
 const entry = (key: string) => bench.find((e) => e.key === key)!;
 const benchSpot = (key: string, tag: [number, number]): Spot => ({ label: entry(key).title, sub: entry(key).status, tag });
 
 // Where each thing's label points, in scene coordinates.
 const SPOTS: Record<string, Spot> = {
-  khrona: benchSpot("khrona", [1010, 104]),
-  murales: benchSpot("murales", [760, 88]),
+  khrona: { ...benchSpot("khrona", [1010, 214]), below: true },
+  murales: { ...benchSpot("murales", [760, 332]), below: true },
   notchkit: benchSpot("notchkit", [750, 414]),
   atelier: benchSpot("atelier", [498, 428]),
   arm: benchSpot("arm", [250, 448]),
@@ -35,7 +35,10 @@ const SPOTS: Record<string, Spot> = {
   rl: benchSpot("rl", [1002, 228]),
   materials: benchSpot("materials", [942, 224]),
   notes: { label: "Notes", sub: "what I write down", tag: [1018, 520] },
-  week: { label: "This week", sub: "what I'm studying", tag: [545, 100] },
+  week: { label: "This week", sub: "what I'm studying", tag: [545, 294], below: true },
+  lamp: { label: "The lamp", sub: "click to switch it", tag: [1430, 398] },
+  hello: { label: "Ad astra", sub: "per alas porci", tag: [1436, 346], below: true },
+  ...Object.fromEntries(work.roles.map((r, i) => [`role-${r.key}`, { label: r.name, sub: `${work.built.filter((b) => b.for === r.key).length} built`, tag: [[1266, 196], [1430, 192], [1272, 320]][i] as [number, number], below: true }])),
   works: { label: "Works", sub: "roles & products", tag: [1340, 64] },
 };
 
@@ -98,7 +101,7 @@ export default function Workshop({ weather, clock: first, notes, sheets, name }:
     return () => removeEventListener("keydown", esc);
   }, [sheet, close]);
 
-  const act = useCallback((key: string) => { setClosing(false); setSheet(key); }, []);
+  const act = useCallback((key: string) => { if (key === "lamp") return flipTheme(); setClosing(false); setSheet(key); }, []);
 
   const time = timeOf(clock.hour);
   const sky = weather?.sky ?? "clear";
@@ -108,7 +111,8 @@ export default function Workshop({ weather, clock: first, notes, sheets, name }:
   const tag = hover ? SPOTS[hover] : null;
   const tagW = tag ? Math.max(tag.label.length * 12.5, tag.sub.length * 8.4) + 40 : 0;
   const open = sheet ? bench.find((e) => e.key === sheet) ?? null : null;
-  const page = sheet && !open ? sheets[sheet] : null;
+  const role = sheet?.startsWith("role-") ? work.roles.find((r) => `role-${r.key}` === sheet) ?? null : null;
+  const page = sheet && !open && !role ? sheets[sheet] : null;
 
   return (
     <Scene.Provider value={{ hover, open: sheet, act, setHover }}>
@@ -269,23 +273,23 @@ export default function Workshop({ weather, clock: first, notes, sheets, name }:
             </Obj>
 
             {/* The pinboard: where I work. */}
-            <Obj k="works">
+            <g>
               <rect x="1150" y="60" width="380" height="300" rx="8" className="f-wood2" />
               <rect x="1166" y="76" width="348" height="268" rx="4" className="f-cork" />
               <rect x="1166" y="76" width="348" height="268" rx="4" fill="url(#ws-cork)" stroke="none" />
               {work.roles.map((r, i) => {
                 const [x, y, a] = [[1186, 98, -4], [1350, 94, 3], [1192, 222, 2]][i] ?? [1186, 98, 0];
                 return (
-                  <g key={r.key} transform={`rotate(${a} ${x + 80} ${y + 46})`}>
+                  <Obj key={r.key} k={`role-${r.key}`}><g transform={`rotate(${a} ${x + 80} ${y + 46})`}>
                     <rect x={x} y={y} width="160" height="92" rx="4" className="f-cream" strokeWidth="3" />
                     <text x={x + 14} y={y + 40} className="ws-type ws-card" style={{ fontSize: r.name.length > 10 ? 15 : 19 }}>{r.name}</text>
                     <text x={x + 14} y={y + 66} className="ws-mono ws-card-sub">{short(r.role).toUpperCase()}</text>
                     <circle cx={x + 80} cy={y + 8} r="7" className="f-coral" strokeWidth="3" />
-                  </g>
+                  </g></Obj>
                 );
               })}
               {/* Ad astra per alas porci: a pig with wings, on its way to the stars. */}
-              <g transform="rotate(-5 1436 266)">
+              <Obj k="hello"><g transform="rotate(-5 1436 266)">
                 <rect x="1374" y="210" width="124" height="134" rx="3" className="f-cream" strokeWidth="3" />
                 <g clipPath="url(#ws-photo)">
                   <rect x="1384" y="220" width="104" height="88" className="f-photo" stroke="none" />
@@ -303,8 +307,8 @@ export default function Workshop({ weather, clock: first, notes, sheets, name }:
                 <rect x="1384" y="220" width="104" height="88" fill="none" strokeWidth="2.5" />
                 <text x="1436" y="332" className="ws-hand" textAnchor="middle">ad astra</text>
               </g>
-              <circle cx="1436" cy="214" r="7" className="f-mustard" strokeWidth="3" />
-            </Obj>
+              <circle cx="1436" cy="214" r="7" className="f-mustard" strokeWidth="3" /></Obj>
+            </g>
 
             {/* The desk. */}
             <rect x="30" y="640" width="1540" height="30" rx="6" className="f-wood" />
@@ -425,14 +429,14 @@ export default function Workshop({ weather, clock: first, notes, sheets, name }:
             </g>
 
             {/* The desk lamp. */}
-            <g aria-hidden="true">
+            <Obj k="lamp">
               <rect x="1500" y="626" width="60" height="14" rx="4" className="f-bezel" />
               <path d="M1524 626l-16-140h8l16 140z" className="f-mustard" strokeWidth="3" />
               <path d="M1508 486l-76-74 6-6 76 74z" className="f-mustard" strokeWidth="3" />
               <circle cx="1512" cy="484" r="8" className="f-bezel" strokeWidth="3" />
               <path d="M1410 398l46 20-18 38-56-18z" className="f-mustard" />
               <circle cx="1410" cy="446" r="8" className="f-cream ws-bulb" strokeWidth="3" />
-            </g>
+            </Obj>
 
             {/* On the floor: an autonomous toy car, and a battery that charges when it brakes. */}
             <Obj k="autonomy">
@@ -463,10 +467,10 @@ export default function Workshop({ weather, clock: first, notes, sheets, name }:
           {/* The label for whatever is under the pointer, above everything. */}
           {tag && (
             <g className="ws-tag" transform={`translate(${tag.tag[0]} ${tag.tag[1]})`} aria-hidden="true">
-              <rect x={-tagW / 2} y="-74" width={tagW} height="60" rx="12" />
-              <path d="M-10 -15l10 12 10-12z" />
-              <text x="0" y="-46" textAnchor="middle" className="ws-tag-title">{tag.label}</text>
-              <text x="0" y="-26" textAnchor="middle" className="ws-tag-sub">{tag.sub.toUpperCase()}{notes[hover!] ? ` · ${notes[hover!]} NOTE${notes[hover!] > 1 ? "S" : ""}` : ""}</text>
+              <rect x={-tagW / 2} y={tag.below ? 14 : -74} width={tagW} height="60" rx="12" />
+              <path d={tag.below ? "M-10 15l10-12 10 12z" : "M-10 -15l10 12 10-12z"} />
+              <text x="0" y={tag.below ? 42 : -46} textAnchor="middle" className="ws-tag-title">{tag.label}</text>
+              <text x="0" y={tag.below ? 62 : -26} textAnchor="middle" className="ws-tag-sub">{tag.sub.toUpperCase()}{notes[hover!] ? ` · ${notes[hover!]} NOTE${notes[hover!] > 1 ? "S" : ""}` : ""}</text>
             </g>
           )}
         </svg>
@@ -477,7 +481,7 @@ export default function Workshop({ weather, clock: first, notes, sheets, name }:
       {sheet && (
         <>
           <div className={`ws-backdrop${closing ? " is-closing" : ""}`} onClick={close} />
-          <Sheet key={sheet} closing={closing} onClose={close} label={open?.title ?? page?.title ?? ""}>
+          <Sheet key={sheet} closing={closing} onClose={close} label={open?.title ?? role?.name ?? page?.title ?? ""}>
             {open ? (
               <>
                 <p className="ws-kicker"><span>{open.no}</span><span className={`status status-${open.status === "Building" ? "go" : open.status === "In progress" ? "work" : open.status === "Reading" ? "read" : "explore"}`}>{open.status}</span></p>
@@ -488,6 +492,25 @@ export default function Workshop({ weather, clock: first, notes, sheets, name }:
                   {open.link && <a className="card-link" href={open.link.href} target="_blank" rel="noopener">{open.link.label}<span aria-hidden="true">↗</span></a>}
                   {notes[open.key] ? <Link className="card-link" href={`/notes?topic=${open.key}`}>{notes[open.key]} note{notes[open.key] > 1 ? "s" : ""}<span aria-hidden="true">→</span></Link> : null}
                 </div>
+              </>
+            ) : role ? (
+              <>
+                <p className="ws-kicker"><span>{role.role}</span></p>
+                <h2 className="ws-sheet-title">{role.name}</h2>
+                <p className="ws-sheet-text">{role.what}</p>
+                <a className="card-link" href={role.href} target="_blank" rel="noopener">{role.href.replace(/^https?:\/\/(www\.)?/, "")}<span aria-hidden="true">↗</span></a>
+                <p className="ws-sub">What I built there</p>
+                <ul className="ws-built">
+                  {work.built.filter((b) => b.for === role.key).map((b) => (
+                    <li key={b.name}>
+                      <a href={b.href} target="_blank" rel="noopener">
+                        <span className="ws-built-name">{b.name}</span>
+                        <span className="ws-built-what">{b.what}</span>
+                        <span className="ws-built-host">{b.href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}<span aria-hidden="true">↗</span></span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </>
             ) : page ? (
               <>

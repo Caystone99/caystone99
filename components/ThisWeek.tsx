@@ -2,34 +2,38 @@ import { courses, duration, week } from "@/lib/timetable";
 
 const day = (date: string, opts: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat("en-GB", { ...opts, timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
 
-// The week's study, day by day, from the course timetable. Today is marked; days already done are quieter. Each
-// item's colour says which course it's from (the legend above names them).
-export default function ThisWeek({ bare }: { bare?: boolean } = {}) {
+// The week's study as a planner: one paper page per day, in the same hand as the bench drawing. Today has a sticker,
+// days already done are stamped, and each page's bar shows how long that day is next to the longest one. Each item's
+// colour tab says which course it's from (the stickers above name them).
+export default function ThisWeek() {
   const w = week();
   if (!w) return null;
   const first = w.days[0].date, last = w.days[4].date;
-  const range = `${day(first, { day: "numeric", ...(first.slice(5, 7) !== last.slice(5, 7) ? { month: "long" } : {}) })}–${day(last, { day: "numeric", month: "long" })}`;
+  const range = `${day(first, { day: "numeric", month: "short" })} – ${day(last, { day: "numeric", month: "short" })}`;
+  const totals = w.days.map((d) => d.items.reduce((s, i) => s + i.minutes, 0));
+  const longest = Math.max(...totals, 1);
 
   return (
-    <section className={bare ? "week-bare" : "section"} aria-labelledby={bare ? undefined : "this-week"}>
-      <div className="section-head">
-        {!bare && <h2 id="this-week" className="h2">{w.next ? "Next week" : "This week"}</h2>}
-        <p className="section-note">What I&apos;m studying, day by day: {range}, {duration(w.minutes)} in all.</p>
+    <section className="planner" aria-label={`${w.next ? "Next week" : "This week"}: ${range}`}>
+      <div className="planner-head">
+        <p className="planner-total"><span className="planner-hours">{duration(w.minutes)}</span><span className="planner-range">of study · {range}{w.next ? " (next week)" : ""}</span></p>
+        <ul className="planner-courses" aria-label="Courses">
+          {w.courses.map((c) => <li key={c} className={`planner-course tone-${courses[c].tone}`}>{courses[c].name}</li>)}
+        </ul>
       </div>
-      <ul className="week-courses" aria-label="Courses">
-        {w.courses.map((c) => <li key={c} className={`week-course tone-${courses[c].tone}`}>{courses[c].name}</li>)}
-      </ul>
       <ol className="week">
-        {w.days.map((d) => {
-          const total = d.items.reduce((s, i) => s + i.minutes, 0);
-          const when = d.date === w.today ? " is-today" : d.date < w.today ? " is-past" : "";
+        {w.days.map((d, n) => {
+          const total = totals[n];
+          const today = d.date === w.today, past = d.date < w.today;
           return (
-            <li key={d.date} className={`week-day${when}`} aria-current={d.date === w.today ? "date" : undefined}>
+            <li key={d.date} className={`week-day${today ? " is-today" : past ? " is-past" : ""}`} aria-current={today ? "date" : undefined} style={{ "--tilt": `${[-1.2, 0.8, -0.6, 1, -0.9][n]}deg` } as React.CSSProperties}>
               <p className="week-date">
-                <span>{day(d.date, { weekday: "short" })} {day(d.date, { day: "numeric" })}</span>
-                {d.date === w.today && <span className="week-today">Today</span>}
+                <span className="week-num">{day(d.date, { day: "numeric" })}</span>
+                <span className="week-wd">{day(d.date, { weekday: "long" })}</span>
                 {total > 0 && <span className="week-total">{duration(total)}</span>}
               </p>
+              {today && <span className="week-sticker">Today</span>}
+              {past && <span className="week-stamp" aria-label="Done">Done ✓</span>}
               {d.items.length ? (
                 <ul className="week-items">
                   {d.items.map((it, i) => (
@@ -40,7 +44,13 @@ export default function ThisWeek({ bare }: { bare?: boolean } = {}) {
                     </li>
                   ))}
                 </ul>
-              ) : <p className="week-rest">Rest</p>}
+              ) : (
+                <div className="week-rest">
+                  <svg viewBox="0 0 64 56" aria-hidden="true"><path d="M22 14q-5-6 0-12M32 14q-5-6 0-12" className="week-steam" /><path d="M46 26h4a8 8 0 0 1 0 16h-4" /><rect x="12" y="20" width="34" height="30" rx="5" className="week-mug" /><path d="M12 30h34" className="week-mug-band" /></svg>
+                  <span>Rest day</span>
+                </div>
+              )}
+              {total > 0 && <i className="week-bar" style={{ "--p": total / longest } as React.CSSProperties} aria-hidden="true" />}
             </li>
           );
         })}

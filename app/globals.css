@@ -273,9 +273,15 @@ a { color: inherit; }
 .ws-sheet-title { font-family: var(--font-display), sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 56px); line-height: 0.96; letter-spacing: -0.04em; padding-right: 40px; }
 .ws-sheet-text { color: var(--ink-2); font-size: 16.5px; max-width: 620px; }
 .ws-more { align-self: flex-start; margin-top: 4px; }
+.ws-sub { margin-top: 10px; font-family: var(--font-mono), monospace; font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); }
+.ws-built { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.ws-built a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 18px 20px; border: 3px solid var(--ws-ink); border-radius: 16px; background: var(--ws-cream); color: var(--ws-ink); text-decoration: none; box-shadow: 0 5px 0 -1px var(--ws-ink); transition: transform 0.25s cubic-bezier(0.3, 1.5, 0.5, 1); }
+.ws-built li:nth-child(odd) a { transform: rotate(-0.8deg); } .ws-built li:nth-child(even) a { transform: rotate(0.8deg); }
+.ws-built a:hover { transform: rotate(0deg) translateY(-4px); }
+.ws-built-name { font-family: var(--font-display), sans-serif; font-weight: 800; font-size: 24px; line-height: 1.05; letter-spacing: -0.02em; }
+.ws-built-what { font-size: 14px; line-height: 1.45; opacity: 0.75; flex: 1; }
+.ws-built-host { display: inline-flex; gap: 6px; font-family: var(--font-mono), monospace; font-size: 11.5px; color: var(--ws-coral); }
 .ws-sheet .roles-strip { grid-template-columns: 1fr; gap: 12px; }
-.ws-sheet .week { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
-.week-bare .section-head { margin-bottom: 14px; }
 @keyframes ws-rise { from { transform: translateY(100%); } }
 @keyframes ws-sink { to { transform: translateY(105%); } }
 @keyframes ws-fade { from { opacity: 0; } }
@@ -876,25 +882,45 @@ select.input { appearance: none; background-image: linear-gradient(45deg, transp
 @media (max-width: 760px) { .graph-edit { grid-template-columns: 1fr; } }
 
 /* ---------- This week ---------- */
-/* The study week from the course timetable: five days, today marked, a colour for each course. */
-.tone-go { --tone: var(--go); } .tone-read { --tone: var(--read); } .tone-explore { --tone: var(--explore); }
-.week-courses { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: -12px 0 22px; padding: 0; list-style: none; font-family: var(--font-mono), monospace; font-size: 12px; color: var(--ink-2); }
-.week-course { display: inline-flex; align-items: center; gap: 8px; }
-.week-course::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--tone); }
-.week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
-.week-day { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 14px 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--glass); }
-.week-day.is-today { border-color: color-mix(in srgb, var(--accent) 55%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 25%, transparent); }
-.week-day.is-past { opacity: 0.55; }
-.week-date { display: flex; align-items: baseline; gap: 8px; margin: 0; font-family: var(--font-mono), monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); }
-.week-today { color: var(--accent); }
-.week-total { margin-left: auto; color: var(--ink-3); text-transform: none; letter-spacing: 0; }
-.week-items { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.week-item { display: flex; flex-direction: column; gap: 2px; padding-left: 10px; border-left: 2px solid var(--tone, var(--line-2)); }
-.week-item.is-review { --tone: var(--line-2); }
-.week-unit { color: var(--ink); font-size: 14px; line-height: 1.35; }
-.week-detail { color: var(--ink-2); font-size: 13px; line-height: 1.4; }
-.week-time { font-family: var(--font-mono), monospace; font-size: 11px; color: var(--ink-3); }
-.week-rest { margin: 0; color: var(--ink-3); font-family: var(--font-serif), serif; font-style: italic; }
-@media (max-width: 1000px) { .week { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 640px) { .week { grid-template-columns: 1fr; } }
+/* The study week as a planner (components/ThisWeek.tsx): paper pages in the bench drawing's colours and outlines. */
+.planner { --tone: var(--ws-metal); display: flex; flex-direction: column; gap: 22px; }
+.planner .tone-go { --tone: var(--ws-teal); } .planner .tone-read { --tone: var(--ws-blue); } .planner .tone-explore { --tone: var(--ws-iris-2); }
+.planner-head { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 14px 24px; }
+.planner-total { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+.planner-hours { font-family: var(--font-display), sans-serif; font-weight: 800; font-size: 34px; letter-spacing: -0.03em; color: var(--accent); }
+.planner-range { font-family: var(--font-mono), monospace; font-size: 12.5px; letter-spacing: 0.06em; color: var(--ink-2); }
+.planner-courses { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.planner-course { padding: 5px 12px; border: 2px solid var(--ws-ink); border-radius: 999px; background: var(--tone); color: #fff; font-family: var(--font-mono), monospace; font-size: 11.5px; letter-spacing: 0.04em; box-shadow: 0 3px 0 -1px var(--ws-ink); }
+.week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 30px 2px 8px; list-style: none; }
+.week-day {
+  position: relative; display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: 14px 14px 22px;
+  border: 3px solid var(--ws-ink); border-radius: 14px; background: var(--ws-cream); color: var(--ws-ink);
+  box-shadow: 0 6px 0 -1px var(--ws-ink); transform: rotate(var(--tilt, 0deg)); transition: transform 0.3s cubic-bezier(0.3, 1.5, 0.5, 1);
+  background-image: repeating-linear-gradient(transparent 0 27px, color-mix(in srgb, var(--ws-blue) 22%, transparent) 27px 28px); background-position: 0 58px;
+}
+.week-day:hover { transform: rotate(0deg) translateY(-4px); }
+.week-day.is-today { background-color: color-mix(in srgb, var(--ws-mustard) 22%, var(--ws-cream)); }
+.week-day.is-past .week-items, .week-day.is-past .week-date { opacity: 0.5; }
+.week-date { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: end; margin: 0; padding-bottom: 10px; border-bottom: 3px solid var(--ws-ink); }
+.week-num { grid-row: 1 / 3; font-family: var(--font-display), sans-serif; font-weight: 800; font-size: 36px; line-height: 0.9; letter-spacing: -0.04em; }
+.week-wd { align-self: end; font-family: var(--font-mono), monospace; font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+.week-total { grid-column: 2; font-family: var(--font-mono), monospace; font-size: 10.5px; opacity: 0.65; white-space: nowrap; }
+.week-sticker { position: absolute; top: -26px; right: -8px; padding: 4px 10px; border: 2.5px solid var(--ws-ink); border-radius: 8px; background: var(--ws-coral); color: var(--ws-ink); font-family: var(--font-display), sans-serif; font-weight: 800; font-size: 14px; transform: rotate(8deg); box-shadow: 0 3px 0 -1px var(--ws-ink); }
+.week-stamp { position: absolute; bottom: 22px; right: 12px; padding: 2px 8px; border: 2.5px solid var(--ws-coral); border-radius: 6px; color: var(--ws-coral); font-family: var(--font-display), sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; transform: rotate(-10deg); opacity: 0.85; pointer-events: none; white-space: nowrap; }
+.week-items { display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.week-item { display: flex; flex-direction: column; gap: 3px; padding-left: 12px; border-left: 5px solid var(--tone); border-radius: 2px; }
+.week-unit { font-weight: 500; font-size: 14px; line-height: 1.3; }
+.week-detail { font-size: 12.5px; line-height: 1.4; opacity: 0.72; }
+.week-time { align-self: flex-start; margin-top: 3px; padding: 1px 8px; border-radius: 999px; background: color-mix(in srgb, var(--tone) 18%, transparent); font-family: var(--font-mono), monospace; font-size: 10.5px; }
+.week-rest { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 18px 0; font-family: var(--font-serif), serif; font-style: italic; font-size: 20px; }
+.week-rest svg { width: 64px; fill: none; stroke: var(--ws-ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.week-mug { fill: var(--ws-coral); } .week-mug-band { stroke: var(--ws-cream); stroke-width: 4; }
+.week-steam { opacity: 0.5; animation: ws-steam 3s ease-in-out infinite; }
+.week-bar { position: absolute; left: 14px; right: 14px; bottom: 9px; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--ws-ink) 12%, transparent); overflow: hidden; }
+.week-bar::after { content: ""; position: absolute; inset: 0; width: calc(var(--p) * 100%); border-radius: 3px; background: var(--ws-ink); transform-origin: left; animation: week-grow 0.8s 0.3s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes week-grow { from { transform: scaleX(0); } }
+@media (max-width: 860px) {
+  .week { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(clamp(20px, 4vw, 40px) * -1); padding: 18px clamp(20px, 4vw, 40px) 12px; scrollbar-width: none; }
+  .week-day { flex: 0 0 min(250px, 72vw); scroll-snap-align: center; }
+}
 @media (max-width: 520px) { .top .handle { font-size: 16px; } .top-nav { gap: 14px; } }

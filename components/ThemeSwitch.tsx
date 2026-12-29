@@ -16,6 +16,13 @@ function wanted(): Theme {
   return matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
 }
 
+// Flips the theme from anywhere (the desk lamp on the home page does it too); the switch below follows.
+export function flipTheme() {
+  const next: Theme = wanted() === "light" ? "dark" : "light";
+  try { localStorage.setItem("theme", next); } catch {}
+  document.documentElement.dataset.theme = next;
+}
+
 export default function ThemeSwitch() {
   const [theme, setTheme] = useState<Theme | null>(null);
 
@@ -28,7 +35,7 @@ export default function ThemeSwitch() {
     };
     apply();
     // React redraws <html> when a page refreshes (after saving a note, say) and drops data-theme, so it goes back on.
-    const guard = new MutationObserver(() => { if (root.dataset.theme !== wanted()) apply(); });
+    const guard = new MutationObserver(apply);
     guard.observe(root, { attributes: true, attributeFilter: ["data-theme"] });
     const system = matchMedia("(prefers-color-scheme: light)");
     system.addEventListener("change", apply);
@@ -36,11 +43,8 @@ export default function ThemeSwitch() {
   }, []);
 
   function flip() {
-    const next: Theme = theme === "light" ? "dark" : "light";
-    // Remembered first, so the guard above sees the new choice as wanted.
-    try { localStorage.setItem("theme", next); } catch {}
-    document.documentElement.dataset.theme = next;
-    setTheme(next);
+    flipTheme();
+    setTheme(wanted());
   }
 
   const toLight = theme !== "light";

@@ -18,7 +18,7 @@ export default async function Home() {
   const [notes, counts, weather] = await Promise.all([publishedNotes().catch(() => []), countsByTopic(), getWeather()]);
 
   const sheets = {
-    week: { kicker: "Studying", title: "This week", body: <ThisWeek bare /> },
+    week: { kicker: "Studying", title: "This week", body: <ThisWeek /> },
     notes: {
       kicker: "Writing",
       title: "Notes",
@@ -31,7 +31,7 @@ export default async function Home() {
     },
     works: {
       kicker: "Working",
-      title: "Where I work",
+      title: "Where I've worked",
       body: (
         <>
           <ul className="roles-strip">
