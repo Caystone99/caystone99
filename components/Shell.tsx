@@ -6,7 +6,7 @@ import { SketchFilter } from "./Sketch";
 import Stations from "./Stations";
 import ThemeSwitch from "./ThemeSwitch";
 
-// Every page's frame: the top bar with Cotonou's sky and the light/dark switch, and the footer.
+// Every page's frame: the top bar with the local sky and the light/dark switch, and the footer.
 export default async function Shell({ children }: { children: ReactNode }) {
   const weather = await getWeather();
   return (
@@ -32,7 +32,7 @@ export default async function Shell({ children }: { children: ReactNode }) {
             <li><Link href="/works">Works</Link></li>
             <li><Link href="/notes">Notes</Link></li>
           </ul>
-          <p className="foot-note">{person.name} · @{person.handle} · Cotonou, Benin</p>
+          <p className="foot-note">{person.name} · @{person.handle}</p>
         </footer>
       </div>
     </>

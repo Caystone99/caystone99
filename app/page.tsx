@@ -33,7 +33,7 @@ export default async function Home() {
             </span>
           ))}
         </h1>
-        <p className="intro">This is my bench in Cotonou. Everything on it is something I&apos;m building, reading or running: hover over anything to see what it is, click to open it.</p>
+        <p className="intro">This is my bench. Everything on it is something I&apos;m building, reading or running: hover over anything to see what it is, click to open it.</p>
       </section>
 
       <Workshop weather={weather} clock={cotonouClock()} notes={counts} />

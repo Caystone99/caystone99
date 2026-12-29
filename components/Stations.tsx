@@ -16,7 +16,7 @@ export default function Stations({ weather }: { weather: Weather }) {
   }, []);
   const part = (o: Intl.DateTimeFormatOptions) => (now ? new Intl.DateTimeFormat("en-GB", { ...o, timeZone: place.tz }).format(now).padStart(2, "0") : "--");
 
-  const words = weather ? `${weather.temp}°, ${weather.label}${weather.day ? "" : ", night"} in ${place.city}` : `Time in ${place.city}`;
+  const words = weather ? `${weather.temp}°, ${weather.label}${weather.day ? "" : ", night"}` : "Local time";
 
   return (
     <div className="station" title={words} aria-label={`${words}. West Africa Time.`}>

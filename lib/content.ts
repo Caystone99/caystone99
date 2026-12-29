@@ -39,7 +39,7 @@ export const bench: Entry[] = [
   {
     key: "khrona", no: "01", title: "KhronaHQ", field: "company", status: "Building", sketch: "company",
     body: "Operational and growth partners for African tech companies that have real customers but have stalled: we invest, work inside them, and grow them on one shared platform for finance, billing, analytics and infrastructure.",
-    margin: "Lagos · Cotonou",
+    margin: "West Africa",
     link: { href: "https://khronahq.com", label: "khronahq.com" },
   },
   {

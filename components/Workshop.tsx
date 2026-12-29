@@ -3,12 +3,12 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { bench, place, work, type Entry } from "@/lib/content";
+import { bench, work, type Entry } from "@/lib/content";
 import { cotonouClock, type Clock } from "@/lib/clock";
 import type { Weather } from "@/lib/weather";
 
-// The home page: my bench in Cotonou, drawn. Each thing on it is something I'm building, reading or running; hover
-// to see what it is, click to open it. The window shows Cotonou's sky as it is now (time of day and weather), and the
+// The home page: my bench, drawn. Each thing on it is something I'm building, reading or running; hover
+// to see what it is, click to open it. The window shows the sky where I am as it is now (time of day and weather), and the
 // light/dark switch turns the room lights off and the desk lamp on.
 
 type Time = "dawn" | "day" | "dusk" | "night";
@@ -102,7 +102,7 @@ export default function Workshop({ weather, clock: first, notes }: { weather: We
     <Scene.Provider value={{ hover, open: open?.key ?? null, act, setHover }}>
     <div className="ws" data-time={time} data-sky={sky}>
       <div className="ws-stage">
-        <svg viewBox="0 0 1600 960" className="ws-svg" role="group" aria-label={`My bench in ${place.city}. Hover or tab through the things on it.`}>
+        <svg viewBox="0 0 1600 960" className="ws-svg" role="group" aria-label="My bench. Hover or tab through the things on it.">
           <defs>
             <linearGradient id="ws-sky" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" style={{ stopColor: "var(--sky-a)" }} />
@@ -137,7 +137,7 @@ export default function Workshop({ weather, clock: first, notes }: { weather: We
             <path d="M0 772H1600M0 852H1600M0 932H1600M210 700v72M760 772v80M1130 700v72M420 852v80M1340 852v80" className="ws-thin" fill="none" />
             <rect x="-10" y="688" width="1620" height="16" className="f-wood2" />
 
-            {/* Window onto Cotonou: the real sky, now. */}
+            {/* The window: the real sky, now. */}
             <g aria-hidden="true">
               <rect x="70" y="50" width="360" height="330" rx="10" className="f-wood2" />
               <g clipPath="url(#ws-glass)">
@@ -215,7 +215,7 @@ export default function Workshop({ weather, clock: first, notes }: { weather: We
               <rect x="920" y="100" width="180" height="112" rx="14" className="f-wood2" />
               <rect x="932" y="112" width="156" height="88" rx="8" className="f-ink" />
               <text x="1010" y="158" className="ws-type ws-sign" textAnchor="middle">KHRONA</text>
-              <text x="1010" y="183" className="ws-mono ws-sign-sub" textAnchor="middle">HQ · LAGOS–COTONOU</text>
+              <text x="1010" y="183" className="ws-mono ws-sign-sub" textAnchor="middle">HQ</text>
               {[[928, 108], [1092, 108], [928, 204], [1092, 204]].map(([x, y]) => <circle key={x + "" + y} cx={x} cy={y} r="3" className="f-metal" strokeWidth="2" />)}
             </Obj>
 
