@@ -26,13 +26,13 @@ export default async function Shell({ children }: { children: ReactNode }) {
         </header>
         <main>{children}</main>
         <footer className="foot">
-          <p className="foot-name">{person.name}<span className="foot-handle">@{person.handle}</span></p>
+          <p className="foot-big">Building something that moves, thinks or lasts? <span>Say hello.</span></p>
           <ul className="foot-links">
+            {elsewhere.map((l) => <li key={l.label}><a href={l.href} rel="me noopener" target="_blank">{l.label}<span aria-hidden="true">↗</span></a></li>)}
             <li><Link href="/works">Works</Link></li>
             <li><Link href="/notes">Notes</Link></li>
-            {elsewhere.map((l) => <li key={l.label}><a href={l.href} rel="me noopener" target="_blank">{l.label}<span aria-hidden="true">↗</span></a></li>)}
           </ul>
-          <p className="foot-note">Cotonou, Benin</p>
+          <p className="foot-note">{person.name} · @{person.handle} · Cotonou, Benin</p>
         </footer>
       </div>
     </>

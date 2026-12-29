@@ -31,7 +31,7 @@ export type Entry = {
   status: "Building" | "In progress" | "Exploring" | "Reading";
   body: string;
   margin: string;
-  sketch: "company" | "gallery" | "notch" | "arm" | "hexapod" | "wheels" | "autonomy" | "regen" | "swarm" | "loop" | "book";
+  sketch: "company" | "gallery" | "notch" | "arm" | "hexapod" | "wheels" | "autonomy" | "regen" | "swarm" | "loop" | "book" | "easel";
   link?: { href: string; label: string };
 };
 
@@ -55,42 +55,48 @@ export const bench: Entry[] = [
     link: { href: "https://notch.caleblivingstone.xyz", label: "notch.caleblivingstone.xyz" },
   },
   {
-    key: "arm", no: "04", title: "Arm", field: "robotics", status: "In progress", sketch: "arm",
+    key: "atelier", no: "04", title: "Atelier", field: "software", status: "Building", sketch: "easel",
+    body: "A canvas for AI on the Mac: describe a screen, a thumbnail or a 3D object and a local model builds it live, then refine it by talking, clicking parts and dragging sliders. Everything you make stays on your Mac.",
+    margin: "the easel on the desk",
+    link: { href: "https://atelier.caleblivingstone.xyz", label: "atelier.caleblivingstone.xyz" },
+  },
+  {
+    key: "arm", no: "05", title: "Arm", field: "robotics", status: "In progress", sketch: "arm",
     body: "A robot arm, end to end: the kinematics, the control, and getting the gripper to land where the maths says it should.",
     margin: "notes + footage when it moves",
   },
   {
-    key: "hexapod", no: "05", title: "Hexapod", field: "robotics", status: "In progress", sketch: "hexapod",
+    key: "hexapod", no: "06", title: "Hexapod", field: "robotics", status: "In progress", sketch: "hexapod",
     body: "Six legs, one body. Gaits, balance and uneven ground: the interesting problems start when the floor isn't flat.",
     margin: "notes as it learns to walk",
   },
   {
-    key: "two-wheeler", no: "06", title: "Two-wheeler", field: "robotics", status: "In progress", sketch: "wheels",
+    key: "two-wheeler", no: "07", title: "Two-wheeler", field: "robotics", status: "In progress", sketch: "wheels",
     body: "A two-wheeled robot, from the motors and the control loop up.",
     margin: "on the bench now",
   },
   {
-    key: "autonomy", no: "07", title: "Autonomous systems", field: "robotics", status: "Exploring", sketch: "autonomy",
+    key: "autonomy", no: "08", title: "Autonomous systems", field: "robotics", status: "Exploring", sketch: "autonomy",
     body: "Machines that sense, decide and act on their own, and what that changes about how people and goods move, across very different sectors.",
     margin: "mobility first",
   },
   {
-    key: "regen", no: "08", title: "Regenerative braking", field: "robotics", status: "Exploring", sketch: "regen",
+    key: "regen", no: "09", title: "Regenerative braking", field: "robotics", status: "Exploring", sketch: "regen",
     body: "Recovering the energy a vehicle spends slowing down, instead of losing it as heat. Paired with autonomy, a way to make getting around cheaper and go further.",
     margin: "braking that charges",
   },
   {
-    key: "swarm", no: "09", title: "Swarm", field: "robotics", status: "In progress", sketch: "swarm",
+    key: "swarm", no: "10", title: "Swarm", field: "robotics", status: "In progress", sketch: "swarm",
     body: "Many simple robots, one behaviour. No leader: each follows a few local rules, and the group does the rest.",
-    margin: "the dots at the top of this page run the same idea",
+    margin: "in a jar on the shelf, for now",
   },
   {
-    key: "rl", no: "10", title: "Reinforcement learning", field: "software", status: "Reading", sketch: "loop",
+    key: "rl", no: "11", title: "Reinforcement learning", field: "software", status: "Reading", sketch: "loop",
     body: "Agents that learn by trying and being rewarded, not by being told. Reading everything I can on it, and the thread I keep pulling across the arm, the hexapod, the two-wheeler and the swarm.",
     margin: "obsessed, honestly",
   },
   {
-    key: "materials", no: "11", title: "Material Science", field: "materials", status: "Reading", sketch: "book",
+    key: "materials", no: "12", title: "Material Science", field: "materials", status: "Reading", sketch: "book",
     body: "How what something is made of decides what it can do. Reading for now; notes will land here as reading turns into experiments.",
     margin: "reading list soon",
   },
