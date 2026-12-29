@@ -11,7 +11,9 @@ const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400"], variable: "--f
 export const metadata: Metadata = {
   title: "Caleb-Livingstone Emmanuel",
   description: "Robots, software, material science, and the companies around them. What I'm building, reading and running, and KhronaHQ.",
-  openGraph: { title: "Caleb-Livingstone Emmanuel", description: "I build things that move, think and last.", type: "website" },
+  metadataBase: new URL("https://caleblivingstone.xyz"),
+  openGraph: { title: "Caleb-Livingstone Emmanuel", description: "I build things that move, think and last.", type: "website", url: "/", siteName: "Caleb-Livingstone Emmanuel" },
+  twitter: { card: "summary_large_image", title: "Caleb-Livingstone Emmanuel", description: "I build things that move, think and last.", creator: "@caystone_99" },
 };
 
 export const viewport: Viewport = {
